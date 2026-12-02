@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>منصة مساري الذكية | دليلك لاختيار التخصص بعد التوجيهي</title>
+<meta name="description" content="منصة مساري الذكية: التخصصات الجامعية ومعدلات القبول، المقارنة بين التخصصات، المرشد مساري، وحاسبة معدل الثانوية العامة للنظام الجديد.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6fb; --card:#ffffff; --ink:#14213d; --muted:#5b6784; --line:#e3e8f2;
+  --brand:#4338ca; --brand2:#0ea5a4; --accent:#f59e0b;
+  --demand:#059669; --demand-bg:#d1fae5;
+  --sat:#b45309; --sat-bg:#fef3c7;
+  --stag:#be123c; --stag-bg:#ffe4e6;
+  --radius:20px; --shadow:0 10px 30px rgba(20,33,61,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Tajawal',sans-serif;background:var(--bg);color:var(--ink);line-height:1.8;font-size:16px;min-height:100vh;display:flex;flex-direction:column}
+h1,h2,h3,h4,.cairo{font-family:'Cairo','Tajawal',sans-serif}
+button,input,select{font-family:inherit;font-size:inherit}
+a{color:var(--brand)}
+
+/* ---------- Header ---------- */
+header{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.hwrap{max-width:1200px;margin:auto;padding:10px 20px;display:flex;align-items:center;gap:18px;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:12px;cursor:pointer;text-decoration:none;color:inherit;background:none;border:0}
+.logo svg{width:50px;height:50px;flex:none}
+.logo b{display:block;font-family:'Cairo';font-weight:900;font-size:1.25rem;line-height:1.1;color:var(--ink)}
+.logo small{font-size:.78rem;color:var(--muted);font-weight:500}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav button{background:transparent;border:0;padding:9px 15px;border-radius:12px;font-weight:700;color:var(--muted);cursor:pointer;transition:.2s;font-family:'Cairo'}
+nav button:hover{background:#eef0ff;color:var(--brand)}
+nav button.active{background:linear-gradient(135deg,var(--brand),#6366f1);color:#fff;box-shadow:0 6px 16px rgba(67,56,202,.3)}
+.menu-btn{display:none;background:#eef0ff;border:0;border-radius:12px;width:44px;height:44px;font-size:1.4rem;cursor:pointer;color:var(--brand)}
+
+/* ---------- Layout ---------- */
+main{flex:1;max-width:1200px;width:100%;margin:auto;padding:26px 20px 50px}
+.view{display:none;animation:fade .45s ease}
+.view.active{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.sec-head{margin-bottom:22px}
+.sec-head h2{font-size:1.9rem;font-weight:900;display:flex;align-items:center;gap:10px}
+.sec-head p{color:var(--muted);max-width:780px}
+.tag{display:inline-block;background:#eef0ff;color:var(--brand);font-weight:700;border-radius:999px;padding:3px 14px;font-size:.82rem;margin-bottom:8px}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;border-radius:32px;padding:56px 44px;color:#fff;background:radial-gradient(1200px 400px at 80% -10%,#6366f1 0,transparent 60%),radial-gradient(900px 400px at 0% 110%,#0ea5a4 0,transparent 55%),linear-gradient(135deg,#1e1b4b,#312e81 55%,#134e4a);box-shadow:var(--shadow)}
+.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.12) 1px,transparent 1px);background-size:26px 26px;opacity:.5;pointer-events:none}
+.hero>*{position:relative;z-index:1}
+.hero .pill{display:inline-block;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.3);padding:5px 16px;border-radius:999px;font-size:.88rem;margin-bottom:16px}
+.hero h1{font-size:clamp(2rem,5vw,3.4rem);font-weight:900;line-height:1.3;max-width:760px}
+.hero h1 span{background:linear-gradient(90deg,#fde68a,#5eead4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{max-width:640px;margin-top:14px;font-size:1.1rem;opacity:.92}
+.hero .cta{margin-top:26px;display:flex;gap:12px;flex-wrap:wrap}
+.btn{border:0;cursor:pointer;border-radius:14px;padding:12px 24px;font-weight:800;font-family:'Cairo';transition:.2s;display:inline-flex;align-items:center;gap:8px}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#fbbf24);color:#3b2a00;box-shadow:0 8px 20px rgba(245,158,11,.35)}
+.btn-primary:hover{transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.24)}
+.btn-brand{background:linear-gradient(135deg,var(--brand),#6366f1);color:#fff;box-shadow:0 8px 20px rgba(67,56,202,.3)}
+.btn-brand:hover{transform:translateY(-2px)}
+.btn-soft{background:#eef0ff;color:var(--brand)}
+.btn-soft:hover{background:#e0e4ff}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:18px;padding:16px;text-align:center}
+.stat b{display:block;font-family:'Cairo';font-size:1.8rem;font-weight:900}
+.stat span{font-size:.88rem;opacity:.9}
+
+.home-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:26px}
+.home-card{background:var(--card);border-radius:var(--radius);padding:24px;box-shadow:var(--shadow);cursor:pointer;border:1px solid var(--line);transition:.25s;text-align:right;font-family:inherit}
+.home-card:hover{transform:translateY(-6px);border-color:#c7cbff}
+.home-card .ic{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;font-size:1.7rem;margin-bottom:12px}
+.home-card h3{font-size:1.15rem;font-weight:800;margin-bottom:4px}
+.home-card p{color:var(--muted);font-size:.93rem}
+.ic1{background:#e0e7ff}.ic2{background:#ccfbf1}.ic3{background:#fef3c7}.ic4{background:#fce7f3}
+
+/* ---------- Filters ---------- */
+.toolbar{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px;box-shadow:var(--shadow);margin-bottom:18px;display:grid;gap:12px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:6px 16px;font-weight:700;cursor:pointer;color:var(--muted);transition:.2s;font-family:'Cairo';font-size:.9rem}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.lbl{font-weight:800;font-family:'Cairo';font-size:.9rem;color:var(--ink);min-width:62px}
+.search{width:100%;padding:12px 18px;border:1.5px solid var(--line);border-radius:14px;background:#fafbff;outline:none;transition:.2s}
+.search:focus{border-color:var(--brand);background:#fff}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:.88rem;color:var(--muted)}
+.pill{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:3px 13px;font-weight:800;font-size:.82rem;font-family:'Cairo'}
+.pill::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.s-demand{background:var(--demand-bg);color:var(--demand)}
+.s-sat{background:var(--sat-bg);color:var(--sat)}
+.s-stag{background:var(--stag-bg);color:var(--stag)}
+
+/* ---------- Major cards ---------- */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:18px}
+.mcard{background:var(--card);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow);border:1px solid var(--line);display:flex;flex-direction:column;gap:12px;position:relative;overflow:hidden;transition:.25s}
+.mcard:hover{transform:translateY(-4px)}
+.mcard::before{content:"";position:absolute;top:0;right:0;left:0;height:5px;background:var(--c,#6366f1)}
+.mtop{display:flex;gap:12px;align-items:flex-start}
+.rank{flex:none;width:38px;height:38px;border-radius:12px;background:#eef0ff;color:var(--brand);display:grid;place-items:center;font-family:'Cairo';font-weight:900}
+.mtop h3{font-size:1.18rem;font-weight:800;line-height:1.4;flex:1}
+.mcat{font-size:.82rem;color:var(--muted)}
+.rate{display:flex;align-items:baseline;gap:8px}
+.rate b{font-family:'Cairo';font-size:2.2rem;font-weight:900;color:var(--ink);line-height:1}
+.rate small{color:var(--muted);font-size:.82rem}
+.bar{height:9px;border-radius:99px;background:#eceffa;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--brand2),var(--brand))}
+.mdesc{color:#37425f;font-size:.95rem}
+.unis{display:flex;flex-wrap:wrap;gap:6px}
+.uni{background:#f3f5fb;border:1px solid var(--line);border-radius:10px;padding:2px 10px;font-size:.82rem;font-weight:500}
+.uni b{color:var(--brand);font-weight:700;margin-inline-start:4px}
+.note{font-size:.8rem;color:var(--muted);border-top:1px dashed var(--line);padding-top:8px}
+.est{display:inline-block;font-size:.72rem;background:#f1f5f9;color:#475569;border-radius:8px;padding:0 8px;margin-inline-start:6px}
+.empty{text-align:center;padding:40px;color:var(--muted);background:var(--card);border-radius:var(--radius)}
+.disclaimer{margin-top:22px;background:#fff8e6;border:1px solid #fde4a3;color:#6b4e00;border-radius:16px;padding:14px 18px;font-size:.9rem}
+
+/* ---------- Compare ---------- */
+.cmp-pick{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;align-items:end;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow);margin-bottom:12px}
+.cmp-pick label{font-weight:800;font-family:'Cairo';display:block;margin-bottom:4px;font-size:.92rem}
+select{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:14px;background:#fafbff;outline:none}
+select:focus{border-color:var(--brand)}
+.swap{width:46px;height:46px;border-radius:50%;border:0;background:#eef0ff;color:var(--brand);font-size:1.3rem;cursor:pointer}
+.cmp-cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.ccol{background:var(--card);border-radius:var(--radius);border:1px solid var(--line);box-shadow:var(--shadow);overflow:hidden}
+.chead{padding:20px;color:#fff}
+.ccol:nth-child(1) .chead{background:linear-gradient(135deg,#4338ca,#6366f1)}
+.ccol:nth-child(2) .chead{background:linear-gradient(135deg,#0f766e,#14b8a6)}
+.chead h3{font-size:1.4rem;font-weight:900}
+.chead .meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px;align-items:center}
+.chead .meta .pill{background:#fff}
+.chead .meta span.r{background:rgba(255,255,255,.2);border-radius:999px;padding:3px 14px;font-weight:800;font-size:.85rem;font-family:'Cairo'}
+.cbody{padding:20px;display:grid;gap:16px}
+.cbody h4{font-size:1rem;font-weight:800;margin-bottom:6px}
+.pros li,.cons li{list-style:none;padding:8px 12px 8px 8px;border-radius:12px;margin-bottom:6px;font-size:.94rem;display:flex;gap:8px}
+.pros li{background:#ecfdf5}.pros li::before{content:"✔";color:var(--demand);font-weight:900}
+.cons li{background:#fff1f2}.cons li::before{content:"✖";color:var(--stag);font-weight:900}
+.verdict{margin-top:18px;background:linear-gradient(135deg,#eef0ff,#e6fbf8);border:1px solid #d6dafc;border-radius:var(--radius);padding:18px 22px}
+.verdict h4{font-weight:800;margin-bottom:6px}
+
+/* ---------- Chat ---------- */
+.chat-wrap{display:grid;grid-template-columns:1fr;gap:18px;align-items:start}
+.chat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);display:flex;flex-direction:column;height:calc(100vh - 190px);min-height:600px;max-height:900px;overflow:hidden}
+.chat-head{padding:14px 18px;background:linear-gradient(135deg,#1e1b4b,#4338ca);color:#fff;display:flex;gap:12px;align-items:center}
+.avatar{width:44px;height:44px;border-radius:14px;background:rgba(255,255,255,.18);display:grid;place-items:center;font-size:1.5rem}
+.chat-head b{font-family:'Cairo';font-size:1.05rem;display:block;line-height:1.2}
+.chat-head small{opacity:.85}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#34d399;margin-inline-end:5px}
+.msgs{flex:1;overflow:auto;padding:24px;font-size:1.05rem;display:flex;flex-direction:column;gap:12px;background:#f8f9fe}
+.m{max-width:86%;padding:11px 16px;border-radius:18px;font-size:.96rem;animation:fade .3s}
+.m.bot{background:#fff;border:1px solid var(--line);align-self:flex-start;border-top-right-radius:4px}
+.m.me{background:linear-gradient(135deg,var(--brand),#6366f1);color:#fff;align-self:flex-end;border-top-left-radius:4px}
+.quick{display:flex;gap:8px;flex-wrap:wrap;align-self:flex-start;max-width:96%}
+.rec{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 14px;align-self:flex-start;width:min(100%,430px);animation:fade .3s}
+.rec .rh{display:flex;justify-content:space-between;gap:8px;align-items:center;flex-wrap:wrap}
+.rec b{font-family:'Cairo'}
+.rec .why{font-size:.86rem;color:var(--muted);margin-top:4px}
+.chat-input{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line);background:#fff}
+.chat-input input{flex:1;padding:12px 16px;border:1.5px solid var(--line);border-radius:14px;outline:none;background:#fafbff}
+.chat-input input:focus{border-color:var(--brand)}
+.side{display:grid;gap:14px;grid-template-columns:1fr}
+.sidebox{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;box-shadow:var(--shadow)}
+.sidebox h4{font-weight:800;margin-bottom:8px}
+.sidebox li{list-style:none;font-size:.92rem;color:var(--muted);padding:4px 0}
+.sidebox li b{color:var(--ink)}
+.profile-row{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px dashed var(--line);font-size:.92rem}
+.profile-row:last-child{border:0}
+.profile-row span:first-child{color:var(--muted)}
+.go{display:grid;gap:8px;margin-top:10px}
+.go .btn{justify-content:center;width:100%;font-size:.9rem;padding:10px}
+
+/* ---------- Calculator ---------- */
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:22px}
+.panel h3{font-size:1.2rem;font-weight:900;margin-bottom:4px;display:flex;align-items:center;gap:8px}
+.panel .sub{color:var(--muted);font-size:.9rem;margin-bottom:14px}
+.frow{display:grid;grid-template-columns:1fr 100px 70px;gap:10px;align-items:center;margin-bottom:10px}
+.frow label{font-weight:700}
+.frow small{color:var(--muted);display:block;font-weight:400;font-size:.78rem}
+.frow input{width:100%;padding:10px;border:1.5px solid var(--line);border-radius:12px;text-align:center;outline:none;background:#fafbff;font-weight:700}
+.frow input:focus{border-color:var(--brand);background:#fff}
+.frow .w{font-family:'Cairo';font-weight:800;background:#eef0ff;color:var(--brand);border-radius:10px;text-align:center;padding:6px 0;font-size:.85rem}
+.result{margin-top:18px;display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:center;background:linear-gradient(135deg,#1e1b4b,#4338ca 60%,#0f766e);color:#fff;border-radius:var(--radius);padding:24px;box-shadow:var(--shadow)}
+.ring{--p:0;width:180px;height:180px;border-radius:50%;background:conic-gradient(#fbbf24 calc(var(--p)*1%),rgba(255,255,255,.18) 0);display:grid;place-items:center;margin:auto}
+.ring div{width:140px;height:140px;border-radius:50%;background:#1e1b4b;display:grid;place-items:center;text-align:center}
+.ring b{font-family:'Cairo';font-size:2.1rem;font-weight:900;line-height:1}
+.ring span{font-size:.8rem;opacity:.85;display:block}
+.rlines div{display:flex;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.18);padding:6px 0}
+.rlines div:last-child{border:0}
+.alert{margin-top:10px;background:rgba(251,191,36,.18);border:1px solid rgba(251,191,36,.5);border-radius:12px;padding:8px 12px;font-size:.9rem}
+.gen-tabs{display:flex;gap:8px;margin-bottom:16px;flex-wrap:wrap}
+.info-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin-top:18px}
+.info{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;box-shadow:var(--shadow)}
+.info h4{font-weight:800;margin-bottom:6px;display:flex;gap:8px;align-items:center}
+.info li{margin-inline-start:20px;font-size:.93rem;color:#37425f}
+.planner{margin-top:18px}
+.planner .row{display:flex;gap:10px;flex-wrap:wrap;align-items:end}
+.planner input{padding:10px;border:1.5px solid var(--line);border-radius:12px;width:130px;text-align:center;font-weight:700}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.links a{background:#eef0ff;color:var(--brand);text-decoration:none;font-weight:700;border-radius:12px;padding:8px 16px;font-size:.9rem}
+.links a:hover{background:#e0e4ff}
+
+/* ---------- Footer ---------- */
+footer{background:#0f172a;color:#cbd5e1;margin-top:auto}
+.fwrap{max-width:1200px;margin:auto;padding:30px 20px;display:grid;grid-template-columns:1.2fr 1fr;gap:24px}
+footer h4{color:#fff;font-weight:800;margin-bottom:8px}
+footer a{color:#93c5fd;text-decoration:none;font-size:.9rem}
+footer a:hover{text-decoration:underline}
+.flinks{display:flex;gap:6px 16px;flex-wrap:wrap}
+.copy{border-top:1px solid #1e293b;text-align:center;padding:14px;font-size:.92rem;color:#94a3b8}
+.copy b{color:#fde68a;font-family:'Cairo'}
+
+
+/* ---------- Groups ---------- */
+.group{background:var(--card);border:1px solid var(--line);border-radius:28px;box-shadow:var(--shadow);padding:20px;margin-bottom:24px;border-top:6px solid var(--gc,#6366f1)}
+.ghead{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.ghead .gi{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:1.7rem;background:color-mix(in srgb,var(--gc,#6366f1) 14%,#fff)}
+.ghead h3{font-family:'Cairo';font-size:1.35rem;font-weight:900}
+.ghead p{color:var(--muted);font-size:.9rem}
+.group .mcard{box-shadow:none}
+.group .grid{grid-template-columns:1fr}
+
+
+.selrow{display:grid;grid-template-columns:70px 1fr;gap:10px;align-items:center;margin-bottom:12px}
+.selrow label{font-weight:700}
+.selrow select,.frow select{width:100%;padding:10px;border:1.5px solid var(--line);border-radius:12px;background:#fafbff;font-family:inherit;font-weight:700;outline:none}
+.selrow select:focus,.frow select:focus{border-color:var(--brand)}
+.chsel small{display:block;color:var(--muted);font-size:.72rem;font-weight:700;margin-bottom:2px}
+.frow select{font-size:.85rem;padding:9px 6px}
+
+
+/* ---------- compact majors ---------- */
+#majorGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:stretch}
+#majorGrid .empty{grid-column:1/-1}
+#majorGrid .group{margin-bottom:0;padding:14px;border-radius:22px;min-width:0;display:flex;flex-direction:column;height:100%}
+#majorGrid .group .grid{flex:1;align-content:start}
+#majorGrid .ghead{gap:10px;margin-bottom:10px}
+#majorGrid .ghead .gi{width:40px;height:40px;font-size:1.3rem;border-radius:12px}
+#majorGrid .ghead h3{font-size:1.08rem}
+#majorGrid .ghead p{font-size:.78rem}
+#majorGrid .grid{gap:10px}
+#majorGrid .mcard{padding:11px;gap:7px;border-radius:15px}
+#majorGrid .mcard:hover{transform:none}
+#majorGrid .mcard::before{height:4px}
+#majorGrid .mtop{gap:8px}
+#majorGrid .rank{width:26px;height:26px;border-radius:8px;font-size:.8rem}
+#majorGrid .mtop h3{font-size:.95rem;line-height:1.3}
+#majorGrid .mcat{font-size:.68rem}
+#majorGrid .mtop .pill{font-size:.66rem;padding:2px 8px}
+#majorGrid .rate b{font-size:1.15rem}
+#majorGrid .rate small{font-size:.66rem}
+#majorGrid .bar{margin-top:5px!important}
+#majorGrid .mdesc{font-size:.76rem;line-height:1.5;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+#majorGrid .mcard>div>div[style*="Cairo"]{font-size:.72rem!important;margin-bottom:4px!important}
+#majorGrid .uni{font-size:.68rem;padding:1px 6px;border-radius:8px}
+#majorGrid .note{font-size:.7rem;padding:5px 8px}
+
+
+/* ---------- compact compare + mentor ---------- */
+#compare .cmp-pick{padding:12px;gap:8px}
+#compare .chead{padding:14px}
+#compare .chead h3{font-size:1.2rem}
+#compare .cbody{padding:14px;gap:12px}
+#compare .cbody h4{font-size:.9rem}
+#compare .cbody p,#compare .pros li,#compare .cons li{font-size:.85rem}
+#compare .uni{font-size:.75rem}
+#mentor .chat{height:calc(100vh - 250px);min-height:440px;max-height:640px}
+#mentor .msgs{padding:16px;font-size:.95rem}
+#mentor .chat-head{padding:10px 14px}
+#mentor .chat-input{padding:10px}
+#mentor .chat-input input{padding:10px 14px}
+#mentor .chat-wrap{max-width:820px;margin-inline:auto}
+
+
+#compare{max-width:960px;margin-inline:auto}
+#compare .cmp-pick{padding:10px;gap:6px;border-radius:18px}
+#compare .cmp-pick select{padding:8px 10px;font-size:.9rem}
+#compare .chead{padding:11px 13px}
+#compare .chead h3{font-size:1.05rem}
+#compare .cbody{padding:11px;gap:9px}
+#compare .cbody h4{font-size:.82rem}
+#compare .cbody p,#compare .pros li,#compare .cons li{font-size:.78rem;line-height:1.55}
+#compare .pros li,#compare .cons li{padding:6px 8px}
+#compare .uni{font-size:.7rem}
+#compare .verdict,#compare .conclusion{font-size:.85rem}
+
+#msgs .m{white-space:pre-line}
+
+/* ---------- Responsive ---------- */
+@media(max-width:980px){
+  .home-grid{grid-template-columns:repeat(2,1fr)}
+  .chat-wrap{grid-template-columns:1fr}
+  .side{grid-template-columns:1fr 1fr}
+  
+}
+@media(max-width:820px){
+  .menu-btn{display:block}
+  nav{display:none;position:absolute;top:100%;right:0;left:0;background:#fff;padding:12px 16px;border-bottom:1px solid var(--line);flex-direction:column}
+  nav.open{display:flex}
+  .hero{padding:36px 22px;border-radius:24px}
+  .cmp-pick,.calc-grid,.fwrap{grid-template-columns:1fr}
+  .swap{margin:auto;transform:rotate(90deg)}
+  .result{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+  .home-grid,.side{grid-template-columns:1fr}
+  .grid{grid-template-columns:1fr}
+  .frow{grid-template-columns:1fr 84px 58px}
+  .sec-head h2{font-size:1.5rem}
+  .cmp-cols{gap:8px}
+  .rg{display:none}
+  #majorGrid{gap:8px}
+  #majorGrid .group{padding:8px;border-radius:16px}
+  #majorGrid .ghead{flex-direction:column;align-items:flex-start;gap:4px}
+  #majorGrid .ghead .gi{width:32px;height:32px;font-size:1.1rem}
+  #majorGrid .ghead h3{font-size:.88rem}
+  #majorGrid .ghead p{font-size:.66rem}
+  #majorGrid .mcard{padding:8px}
+  #majorGrid .mtop{flex-wrap:wrap}
+  #majorGrid .mtop h3{font-size:.84rem}
+  #majorGrid .mdesc{display:none}
+  #majorGrid .rate{display:block}
+  #majorGrid .rate small{display:block;font-size:.6rem}
+  .chead .meta{flex-direction:column;align-items:flex-start}
+  .chead{padding:12px}
+  .chead h3{font-size:1rem}
+  .chead .meta{gap:5px}
+  .chead .meta .pill{font-size:.7rem;padding:2px 8px}
+  .chead .meta span.r{font-size:.7rem;padding:2px 8px}
+  .cbody{padding:10px;gap:10px}
+  .cbody h4{font-size:.85rem}
+  .cbody p,.pros li,.cons li{font-size:.8rem}
+  .pros li,.cons li{padding:6px;gap:4px}
+  .cbody .uni{font-size:.72rem;padding:1px 6px}
+  .group{padding:12px;border-radius:22px}
+  .ghead h3{font-size:1.1rem}
+}
+</style>
+</head>
+<body>
+
+<!-- ======================= HEADER ======================= -->
+<header>
+  <div class="hwrap">
+    <button class="logo" onclick="go('home')" aria-label="الرئيسية">
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4338ca"/><stop offset="1" stop-color="#0ea5a4"/></linearGradient>
+          <linearGradient id="lg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fde68a"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+        </defs>
+        <rect width="64" height="64" rx="18" fill="url(#lg1)"/>
+        <path d="M32 33 V13" stroke="url(#lg2)" stroke-width="4.5" stroke-linecap="round" fill="none"/>
+        <path d="M23 21 L32 12 L41 21" stroke="url(#lg2)" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <path d="M11 38 Q21.5 33.5 32 38 Q42.5 33.5 53 38 V50 Q42.5 45.5 32 50 Q21.5 45.5 11 50 Z" fill="#fff"/>
+        <path d="M32 38 V50" stroke="#4338ca" stroke-width="2" opacity=".55"/>
+      </svg>
+      <span><b>منصة مساري الذكية</b></span>
+    </button>
+    <nav id="nav">
+      <button data-v="majors" onclick="go('majors')">🎓 التخصصات الجامعية</button>
+      <button data-v="compare" onclick="go('compare')">⚖️ المقارنة بين التخصصات</button>
+      <button data-v="mentor" onclick="go('mentor')">🤖 المرشد مساري</button>
+      <button data-v="calc" onclick="go('calc')">🧮 حاسبة المعدل</button>
+    </nav>
+    <button class="menu-btn" onclick="document.getElementById('nav').classList.toggle('open')" aria-label="القائمة">☰</button>
+  </div>
+</header>
+
+<main>
+
+<!-- ======================= HOME ======================= -->
+<section class="view active" id="home">
+  <div class="hero">
+    <span class="pill">✨ لطلبة التوجيهي الأردني — منصتك لاختيار تخصصك المناسب</span>
+    <h1>اختر تخصصك <span>بثقة</span>، وارسم مسارك الجامعي بذكاء</h1>
+    <p>معدلات القبول التنافسية لعام 2026-2027، تصنيف التخصصات بين مطلوب ومشبع وراكد، مقارنة واضحة بين تخصصين، ومرشد ذكي يرافقك خطوة بخطوة.</p>
+    <div class="cta">
+      <button class="btn btn-primary" onclick="go('mentor')">🤖 ابدأ مع المرشد مساري</button>
+      <button class="btn btn-ghost" onclick="go('majors')">استعرض التخصصات</button>
+    </div>
+  </div>
+  <div class="home-grid">
+    <button class="home-card" onclick="go('majors')"><div class="ic ic1">🎓</div><h3>التخصصات الجامعية</h3><p>أكثر من 50 تخصصًا مصنفة بحسب المجال، مع معدلات القبول التنافسية والجامعات التي تدرّسها.</p></button>
+    <button class="home-card" onclick="go('compare')"><div class="ic ic2">⚖️</div><h3>المقارنة بين التخصصات</h3><p>مقارنة جنبًا إلى جنب بين تخصصين: معدل القبول والجامعات والإيجابيات والسلبيات.</p></button>
+    <button class="home-card" onclick="go('mentor')"><div class="ic ic3">🤖</div><h3>المرشد مساري</h3><p>أداة تقترح تخصصات استنادًا إلى الميول والمعدل والجامعة المفضلة.</p></button>
+    <button class="home-card" onclick="go('calc')"><div class="ic ic4">🧮</div><h3>حاسبة المعدل</h3><p>حساب معدل الثانوية العامة وفق نظام العامين: 30% للصف الحادي عشر و70% للصف الثاني عشر.</p></button>
+  </div>
+</section>
+
+<!-- ======================= MAJORS ======================= -->
+<section class="view" id="majors">
+  <div class="sec-head">
+    <h2>🎓 التخصصات الجامعية</h2>
+  </div>
+  <div class="toolbar">
+    <input class="search" id="q" placeholder="🔍 ابحث عن تخصص أو جامعة…" oninput="renderMajors()">
+    <div class="chips"><span class="lbl">المجال:</span><span id="catChips" class="chips"></span></div>
+    <div class="chips"><span class="lbl">الحالة:</span><span id="stChips" class="chips"></span></div>
+    <div class="legend">
+      <span><span class="pill s-demand">مطلوب</span> فرص التعيين أعلى من عدد الخريجين</span>
+      <span><span class="pill s-sat">مشبع</span> أعداد الخريجين تكفي الحاجة</span>
+      <span><span class="pill s-stag">راكد</span> أعداد كبيرة بانتظار التعيين</span>
+    </div>
+  </div>
+  <div id="majorGrid"></div>
+  <div class="disclaimer">
+    <b>تنبيه مهم:</b> معدلات القبول التنافسية تتغير كل عام بحسب أعداد المتقدمين والمقاعد، ولا تضمن القبول مستقبلًا. المعدلات الطبية مأخوذة مما أعلنته وحدة تنسيق القبول الموحد عبر وكالة الأنباء الأردنية (بترا)، وبقية التخصصات مأخوذة من بيانات القبول الموحد المنشورة لعام 2026/2027 وقد تُدرج فيها الجامعات الرئيسة فقط. للتحقق النهائي راجع <a href="https://www.admhec.gov.jo" target="_blank" rel="noopener">admhec.gov.jo</a>.
+    تصنيف (مطلوب / مشبع / راكد) مبني على آخر دراسة منشورة لديوان الخدمة المدنية (هيئة الخدمة والإدارة العامة) لعام 2023، والتخصصات التي لم تُذكر فيها صراحةً وُسمت بـ«تصنيف تقديري».
+  </div>
+</section>
+
+<!-- ======================= COMPARE ======================= -->
+<section class="view" id="compare">
+  <div class="sec-head">
+    <h2>⚖️ المقارنة بين التخصصات</h2>
+  </div>
+  <div class="cmp-pick">
+    <div><label for="selA">التخصص الأول</label><select id="selA" onchange="renderCompare()"></select></div>
+    <button class="swap" title="تبديل" onclick="swapCmp()">⇄</button>
+    <div><label for="selB">التخصص الثاني</label><select id="selB" onchange="renderCompare()"></select></div>
+  </div>
+  <div class="cmp-cols" id="cmpCols"></div>
+  <div class="verdict" id="verdict"></div>
+</section>
+
+<!-- ======================= MENTOR ======================= -->
+<section class="view" id="mentor">
+  <div class="sec-head">
+    <h2>🤖 المرشد مساري</h2>
+  </div>
+  <div class="chat-wrap">
+    <div class="chat">
+      <div class="chat-head"><div class="avatar">🧭</div><div><b>المرشد مساري</b><small><span class="dot"></span>جاهز لمساعدتك</small></div></div>
+      <div class="msgs" id="msgs"></div>
+      <form class="chat-input" onsubmit="sendChat(event)">
+        <input id="chatIn" placeholder="اكتب رسالتك… مثال: معدلي 91" autocomplete="off">
+        <button class="btn btn-brand" type="submit">إرسال</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= CALCULATOR ======================= -->
+<section class="view" id="calc">
+  <div class="sec-head">
+    <h2>🧮 حاسبة معدل الثانوية العامة</h2>
+  </div>
+
+  <div class="calc-grid">
+    <div class="panel">
+      <h3>الصف الحادي عشر <span class="pill s-demand" style="margin-inline-start:auto">30%</span></h3>
+      <div class="selrow"><label>الجيل</label>
+        <select id="gen11" onchange="setGen11()"><option value="0809">جيل 2008 و2009</option><option value="10">جيل 2010 فما بعد</option></select>
+      </div>
+      <div class="frow"><label>اللغة العربية</label><input type="number" min="0" max="100" step="0.5" id="a1" oninput="calc()" placeholder="0–100"><div class="w">من 100</div></div>
+      <div class="frow"><label id="a2l">اللغة الإنجليزية</label><input type="number" min="0" max="100" step="0.5" id="a2" oninput="calc()" placeholder="0–100"><div class="w">من 100</div></div>
+      <div class="frow"><label>التربية الإسلامية</label><input type="number" min="0" max="60" step="0.5" id="a3" oninput="calc()" placeholder="0–60"><div class="w">من 60</div></div>
+      <div class="frow"><label>تاريخ الأردن</label><input type="number" min="0" max="40" step="0.5" id="a4" oninput="calc()" placeholder="0–40"><div class="w">من 40</div></div>
+    </div>
+    <div class="panel">
+      <h3>الصف الثاني عشر <span class="pill s-sat" style="margin-inline-start:auto">70%</span></h3>
+      <div class="selrow"><label>الجيل</label>
+        <select id="gen12" onchange="setGen12()"><option value="2008">جيل 2008 (ستة حقول)</option><option value="2009">جيل 2009 فما بعد (أربعة حقول)</option></select>
+      </div>
+      <div class="selrow"><label>الحقل</label>
+        <select id="field12" onchange="renderSlots()"></select>
+      </div>
+      <div id="slots"></div>
+    </div>
+  </div>
+
+  <div class="result">
+    <div class="ring" id="ring"><div><p><b id="finalPct">--</b><span>المعدل النهائي %</span></p></div></div>
+    <div>
+      <div class="rlines">
+        <div><span>معدل الصف الحادي عشر (من 30)</span><b id="p1">--</b></div>
+        <div><span>معدل الصف الثاني عشر (من 70)</span><b id="p2">--</b></div>
+        <div><span>المجموع من 1000</span><b id="tot">--</b></div>
+      </div>
+      <div id="calcAlert"></div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ======================= FOOTER ======================= -->
+<footer>
+  <div class="fwrap">
+    <div>
+      <h4>🧭 منصة مساري الذكية</h4>
+      <p style="font-size:.92rem">دليلك لاختيار التخصص بعد الثانوية العامة في الأردن. المعلومات استرشادية وتُحدَّث بحسب إعلانات الجهات الرسمية، ولا تغني عن مراجعة مواقعها.</p>
+    </div>
+    <div>
+      <h4>المصادر الرسمية</h4>
+      <div class="flinks">
+        <a href="https://moe.gov.jo" target="_blank" rel="noopener">وزارة التربية والتعليم وتنمية الموارد البشرية</a>
+        <a href="https://www.admhec.gov.jo" target="_blank" rel="noopener">وحدة تنسيق القبول الموحد</a>
+        <a href="https://mohe.gov.jo" target="_blank" rel="noopener">وزارة التعليم العالي والبحث العلمي</a>
+        <a href="https://spac.gov.jo" target="_blank" rel="noopener">هيئة الخدمة والإدارة العامة</a>
+        <a href="https://petra.gov.jo" target="_blank" rel="noopener">وكالة الأنباء الأردنية (بترا)</a>
+      </div>
+    </div>
+  </div>
+  <div class="copy">تطوير <b>خالد الحوراني</b> — جميع الحقوق محفوظة © 2026</div>
+</footer>
+
+<script>
+/* =====================================================
+   البيانات
+   المعدلات: المعدلات التنافسية المعلنة لقبول 2026/2027 (طلبة التوجيهي للسنة الحالية)
+   status: demand=مطلوب | sat=مشبع | stag=راكد
+   est: true = تصنيف تقديري (غير مذكور صراحةً في دراسة ديوان الخدمة المدنية 2023)
+   ===================================================== */
+const CATS = {
+  health:{n:'الطبية والصحية',c:'#e11d48'},
+  eng:{n:'الهندسية',c:'#4338ca'},
+  tech:{n:'التقنية والحاسوب',c:'#0ea5a4'},
+  biz:{n:'الأعمال والمحاسبة',c:'#f59e0b'},
+  law:{n:'القانون والحقوق',c:'#7c3aed'},
+  lang:{n:'اللغات والآداب',c:'#db2777'},
+  sci:{n:'العلوم الأساسية',c:'#0891b2'},
+  edu:{n:'التربية والعلوم الاجتماعية',c:'#65a30d'}
+};
+const STATUS = {demand:'مطلوب',sat:'مشبع',stag:'راكد'};
+
+const MAJORS = [
+ {id:'med',name:'الطب البشري',cats:['health'],status:'demand',
+  unis:[['الأردنية',99.3],['العلوم والتكنولوجيا',99.0],['الهاشمية',98.4],['اليرموك',98.1],['البلقاء التطبيقية',97.9],['مؤتة',97.6]],
+  desc:'دراسة تشخيص الأمراض وعلاجها والوقاية منها. ست سنوات دراسية تليها سنة امتياز ثم التخصص الدقيق (بورد).',
+  cmp:'مسار طويل وتنافسي يمنح مكانة مهنية عالية وطلبًا مستمرًا، ويتطلب التزامًا دراسيًا وزمنيًا كبيرًا.',
+  pros:['طلب مرتفع على الأطباء وفق دراسة ديوان الخدمة المدنية','مكانة اجتماعية ومهنية عالية','فرص عمل محلية ودولية وتخصصات دقيقة متنوعة'],
+  cons:['أعلى معدل قبول بين التخصصات','سنوات دراسة طويلة وضغط نفسي وزمني كبير','تكلفة دراسية مرتفعة ومقاعد محدودة']},
+ {id:'dent',name:'طب الأسنان',cats:['health'],status:'sat',
+  unis:[['الأردنية',98.5],['العلوم والتكنولوجيا',98.2],['الهاشمية',97.55],['مؤتة',97.4]],
+  desc:'تشخيص أمراض الفم والأسنان وعلاجها وتجميلها، وتشمل الدراسة جانبًا نظريًا وتدريبًا سريريًا مكثفًا (خمس سنوات).',
+  cmp:'مهنة صحية بمردود جيد خاصة مع العيادة الخاصة، لكن أعداد الخريجين كبيرة في سوق العمل الحكومي.',
+  pros:['إمكانية فتح عيادة خاصة والعمل المستقل','دخل جيد ومرونة في ساعات العمل','مجال يجمع المهارة اليدوية والعلمية'],
+  cons:['تشبّع في التعيين الحكومي','تكاليف إنشاء العيادة مرتفعة','معدل قبول مرتفع جدًا']},
+ {id:'ceng',name:'هندسة الحاسوب',cats:['eng','tech'],status:'stag',
+  unis:[['الأردنية',97.5],['الهاشمية',90.6],['اليرموك',83.4],['مؤتة',80.1]],
+  desc:'تجمع بين الأجهزة والبرمجيات: تصميم الأنظمة المدمجة والشبكات والذكاء الاصطناعي وتطوير البرمجيات.',
+  cmp:'تخصص مرن يفتح الباب لقطاع التقنية محليًا وعن بُعد، لكن التعيين الحكومي فيه راكد بحسب الدراسة الرسمية.',
+  pros:['مجال تقني واسع وقابل للعمل عن بُعد','مهارات تنافسية في سوق التقنية العالمي','تتنوع مساراته بين الأجهزة والبرمجة والذكاء الاصطناعي'],
+  cons:['راكد في ديوان الخدمة المدنية','منافسة كبيرة من تخصصات الحاسوب الأخرى','يتطلب تحديثًا مستمرًا للمهارات']},
+ {id:'pharmd',name:'دكتور الصيدلة',cats:['health'],status:'sat',
+  unis:[['الأردنية',97.3],['العلوم والتكنولوجيا',97.0]],
+  desc:'برنامج صيدلة سريري متقدم يركّز على الرعاية الدوائية للمريض وإدارة العلاج، ومدته أطول من برنامج الصيدلة.',
+  cmp:'مسار سريري متقدم داخل المستشفيات، لكن التعيين الحكومي للصيادلة مشبع.',
+  pros:['دور سريري داخل الفريق الطبي','مؤهل مهني أعلى مستوى','فرص في المستشفيات والصناعات الدوائية'],
+  cons:['سنوات دراسة أطول','تشبّع سوق الصيادلة','معدل قبول مرتفع']},
+ {id:'cs',name:'علم الحاسوب',cats:['tech'],status:'sat',
+  unis:[['الأردنية',97.3]],
+  desc:'دراسة الخوارزميات وهياكل البيانات وهندسة البرمجيات وقواعد البيانات وأسس الذكاء الاصطناعي.',
+  cmp:'أساس نظري قوي للبرمجة والذكاء الاصطناعي، مع منافسة كبيرة في سوق العمل.',
+  pros:['أساس قوي للبرمجة وتحليل البيانات','فرص عمل حر وعن بُعد','قابلية الانتقال إلى مجالات الذكاء الاصطناعي'],
+  cons:['مصنّف مشبعًا في التعيين الحكومي','منافسة عالمية شديدة','يعتمد النجاح فيه على المشاريع العملية']},
+ {id:'appeng',name:'اللغة الإنجليزية التطبيقية',cats:['lang'],status:'sat',est:false,
+  unis:[['الأردنية',97.0]],
+  desc:'تركّز على المهارات اللغوية التطبيقية كالكتابة والترجمة والتواصل المهني، وتؤهل للعمل في التعليم والإعلام والشركات.',
+  cmp:'تخصص لغوي بتوجه عملي، يناسب من يريد مهارات التواصل والترجمة، مع تشبّع في مجال التعليم.',
+  pros:['مهارة مطلوبة في معظم القطاعات','مسارات متعددة: ترجمة، محتوى، تعليم','يمكن دمجها مع مهارات رقمية أو تسويقية'],
+  cons:['اللغة الإنجليزية مشبعة في التعيين الحكومي','الاعتماد على مهارات إضافية لرفع فرص العمل','تنافس كبير من خريجي اللغات']},
+ {id:'pharm',name:'الصيدلة',cats:['health'],status:'sat',
+  unis:[['الأردنية',96.6],['العلوم والتكنولوجيا',96.4],['الهاشمية',95.8],['اليرموك',95.6],['مؤتة',95.4]],
+  desc:'دراسة تركيب الأدوية وفعاليتها وصرفها والتوعية بها، وتؤهل للعمل في الصيدليات والمصانع الدوائية والمستشفيات.',
+  cmp:'مهنة صحية مستقرة وسهلة الدخول للقطاع الخاص، لكن أعداد الخريجين مرتفعة.',
+  pros:['فرص في الصيدليات والمصانع والمستشفيات','إمكانية فتح صيدلية خاصة','مجال علمي مستقر نسبيًا'],
+  cons:['تشبّع الخريجين في التعيين الحكومي','رواتب بداية متواضعة في القطاع الخاص','معدل قبول مرتفع']},
+ {id:'eng_lit',name:'اللغة الإنجليزية وآدابها',cats:['lang'],status:'sat',
+  unis:[['الأردنية',95.9],['الهاشمية',85.7],['اليرموك',75.9],['مؤتة',65.0]],
+  desc:'دراسة الأدب الإنجليزي واللغويات والترجمة، وتؤهل للتدريس والترجمة والإعلام والعمل في المنظمات.',
+  cmp:'خيار تقليدي لمحبي اللغة والأدب، مع تفاوت كبير في معدلات القبول بين الجامعات.',
+  pros:['معدلات قبول متفاوتة تتيح خيارات أوسع','مهارات لغوية وثقافية','مجالات متنوعة: تعليم، ترجمة، إعلام'],
+  cons:['مشبع في التعيين الحكومي','يتطلب مهارات إضافية للتميز','اعتماد كبير على التعليم كوجهة عمل']},
+ {id:'mechatronics',name:'هندسة الميكاترونكس',cats:['eng'],status:'stag',est:true,
+  unis:[['الأردنية',95.7]],
+  desc:'تدمج الميكانيك والكهرباء والإلكترونيات والتحكم والبرمجة لتصميم الروبوتات والأنظمة الذكية والأتمتة.',
+  cmp:'تخصص متعدد الاختصاصات يناسب الصناعة والأتمتة، وفرصه الحكومية محدودة.',
+  pros:['يجمع عدة تخصصات هندسية','مناسب للصناعات الذكية والأتمتة','مجال حديث ومتنامٍ'],
+  cons:['فرص حكومية محدودة','قلة الجامعات التي تطرحه','يحتاج بناء خبرة عملية مبكرة']},
+ {id:'elec',name:'الهندسة الكهربائية',cats:['eng'],status:'sat',
+  unis:[['الأردنية',95.7]],
+  desc:'تغطي القوى الكهربائية والإلكترونيات والاتصالات والتحكم، وتؤهل للعمل في الطاقة والاتصالات والصناعة.',
+  cmp:'هندسة أساسية بطلب جيد في الطاقة، لكن أعداد المهندسين كبيرة.',
+  pros:['مجالات واسعة: طاقة، اتصالات، تحكم','فرص في مشاريع الطاقة المتجددة','أساس قوي لتخصصات متقدمة'],
+  cons:['تشبّع في التعيين الحكومي','مؤهل إضافي مفيد لتمييز الخريج','معدل قبول مرتفع في الأردنية']},
+ {id:'law',name:'القانون (الحقوق)',cats:['law'],status:'sat',
+  unis:[['الأردنية',95.7],['اليرموك',94.0],['آل البيت',88.9],['مؤتة',87.9]],
+  desc:'دراسة التشريعات والأنظمة القانونية والقضاء، وتؤهل للمحاماة والقضاء والعمل القانوني في الشركات والدوائر.',
+  cmp:'مهنة عريقة بمسارات متعددة (محاماة، قضاء، استشارات)، لكنها مشبعة وتحتاج صبرًا في بداياتها.',
+  pros:['مسارات مهنية متنوعة','مهارات تحليل وإقناع مطلوبة','إمكانية العمل الحر في المحاماة'],
+  cons:['تشبّع الخريجين','بدايات مهنية صعبة ورواتب متواضعة','يتطلب تدريبًا ونجاحًا في امتحانات المزاولة']},
+ {id:'indus',name:'الهندسة الصناعية',cats:['eng'],status:'sat',est:true,
+  unis:[['الأردنية',95.48]],
+  desc:'تحسين العمليات الإنتاجية والجودة وسلاسل الإمداد وإدارة المشاريع وتخطيط الموارد.',
+  cmp:'هندسة تجمع الجانب التقني والإداري، مناسبة لمن يحب التحسين والتنظيم.',
+  pros:['تجمع الهندسة والإدارة','فرص في المصانع واللوجستيات','مهارات قابلة للنقل بين القطاعات'],
+  cons:['تصنيف تقديري يميل إلى التشبع','تعتمد الفرص على القطاع الصناعي','منافسة من تخصصات الإدارة']},
+ {id:'nurs',name:'التمريض',cats:['health'],status:'demand',
+  unis:[['الأردنية',95.3],['الهاشمية',94.0],['اليرموك',92.8],['مؤتة',91.0]],
+  desc:'رعاية المرضى وتنفيذ الخطط العلاجية والتثقيف الصحي ضمن الفريق الطبي في المستشفيات والمراكز الصحية.',
+  cmp:'مهنة صحية بطلب مرتفع (للإناث بحسب الدراسة) وفرص سفر واسعة، مع ضغط عمل مرتفع.',
+  pros:['طلب مرتفع للإناث وفق دراسة ديوان الخدمة','فرص عمل خارجية واسعة','مدة دراسة معتدلة نسبيًا'],
+  cons:['مشبع للذكور في التعيين الحكومي','ضغط عمل ونوبات ليلية','رواتب بداية متفاوتة']},
+ {id:'pt',name:'العلاج الطبيعي',cats:['health'],status:'sat',
+  unis:[['الأردنية',95.2],['العلوم والتكنولوجيا',94.3],['الهاشمية',93.7]],
+  desc:'تأهيل المصابين وأصحاب الحالات العضلية والعصبية بالتمارين والوسائل العلاجية لاستعادة الحركة والوظيفة.',
+  cmp:'مهنة صحية إنسانية تناسب من يحب العمل المباشر مع المرضى، مع تشبّع في التعيين الحكومي.',
+  pros:['عمل مباشر ومؤثر مع المرضى','إمكانية العمل في مراكز خاصة','طلب في الرياضة والتأهيل'],
+  cons:['مشبع حكوميًا','يتطلب جهدًا بدنيًا','تفاوت الدخل بين القطاعين']},
+ {id:'acc',name:'المحاسبة',cats:['biz'],status:'sat',
+  unis:[['الأردنية',94.6],['الهاشمية',78.2],['اليرموك',74.85],['مؤتة',65.0]],
+  desc:'تسجيل العمليات المالية وإعداد القوائم المالية والتدقيق والضرائب وتحليل الأداء المالي للمنشآت.',
+  cmp:'تخصص عملي مطلوب في كل منشأة، مع تشبّع في التعيين الحكومي ويفضَّل دعمه بشهادات مهنية.',
+  pros:['حاجة دائمة في جميع القطاعات','معدلات قبول متدرجة بين الجامعات','شهادات مهنية ترفع القيمة (مثل CPA)'],
+  cons:['مشبع في التعيين الحكومي','يحتاج شهادات إضافية للتميز','رواتب بداية متواضعة']},
+ {id:'mech',name:'الهندسة الميكانيكية',cats:['eng'],status:'sat',
+  unis:[['الأردنية',93.8]],
+  desc:'تصميم الآلات وأنظمة التكييف والطاقة والتصنيع والمركبات وإدارة الإنتاج.',
+  cmp:'هندسة عريقة بفرص صناعية وخليجية، لكنها مشبعة محليًا.',
+  pros:['مجالات واسعة: تصنيع، تكييف، طاقة','فرص عمل في الخليج','يؤهل لعضوية نقابة المهندسين'],
+  cons:['مشبعة في التعيين الحكومي','العمل الميداني متطلب','منافسة كبيرة بين الخريجين']},
+ {id:'cyber',name:'الأمن السيبراني',cats:['tech'],status:'demand',
+  unis:[['الأردنية',93.7],['اليرموك',84.0]],
+  desc:'حماية الأنظمة والشبكات والبيانات من الهجمات الإلكترونية، وتشمل التحليل الجنائي الرقمي واختبار الاختراق وإدارة المخاطر.',
+  cmp:'مجال حديث وسريع النمو وتخصصات الأمن السيبراني مدرجة ضمن المطلوبة، مع حاجة لتعلم مستمر.',
+  pros:['مدرج ضمن التخصصات المطلوبة','طلب عالمي متزايد','رواتب جيدة مع الخبرة والشهادات'],
+  cons:['يتطلب شهادات وتدريبًا مستمرًا','ضغط عمل وطوارئ','برامج جديدة قد تتفاوت جودتها']},
+ {id:'arch',name:'هندسة العمارة',cats:['eng'],status:'sat',
+  unis:[['الأردنية',91.0]],
+  desc:'تصميم المباني والفراغات العمرانية، وتجمع بين الفن والهندسة والتخطيط والاستدامة.',
+  cmp:'تخصص إبداعي بفرص مرتبطة بالإنشاءات، مع تشبّع محلي.',
+  pros:['مجال إبداعي وتصميمي','فرص مكاتب خاصة ومشاريع حرة','مهارات قابلة للتطوير مع التقنيات الحديثة'],
+  cons:['مشبع في التعيين الحكومي','الدخل مرتبط بحركة الإنشاءات','ساعات دراسة وعمل طويلة']},
+ {id:'mkt',name:'التسويق',cats:['biz'],status:'stag',
+  unis:[['الأردنية',90.08]],
+  desc:'دراسة سلوك المستهلك وبناء العلامات التجارية والإعلان والمبيعات والتسويق الرقمي.',
+  cmp:'تخصص ديناميكي يتطور مع المنصات الرقمية، لكنه راكد في التعيين الحكومي (والتسويق الرقمي مطلوب).',
+  pros:['مهارات مطلوبة في القطاع الخاص','التسويق الرقمي ضمن المطلوب في الدراسة','مجال إبداعي ومتجدد'],
+  cons:['راكد في التعيين الحكومي','يعتمد على الإنجاز العملي','منافسة من تخصصات الأعمال']},
+ {id:'chem',name:'الهندسة الكيميائية',cats:['eng'],status:'stag',
+  unis:[['الأردنية',85.1]],
+  desc:'تصميم العمليات الصناعية لتحويل المواد الخام إلى منتجات في الأسمدة والأدوية والبتروكيماويات والغذاء.',
+  cmp:'هندسة صناعية متخصصة ذات فرص في الصناعات الثقيلة، وهي راكدة في التعيين الحكومي.',
+  pros:['فرص في الصناعات الكبرى كالفوسفات والبوتاس','مجال علمي متعمق','عمل في البيئة والطاقة'],
+  cons:['راكدة في التعيين الحكومي','فرص مرتبطة بقطاع صناعي محدود محليًا','بيئات عمل صناعية']},
+ {id:'civil',name:'الهندسة المدنية',cats:['eng'],status:'sat',
+  unis:[['الأردنية',84.6]],
+  desc:'تخطيط وتصميم وتنفيذ المنشآت والطرق والجسور والمياه، وإدارة المشاريع الإنشائية.',
+  cmp:'أكثر الهندسات انتشارًا، بفرص خليجية جيدة وتشبّع محلي واضح.',
+  pros:['مجال واسع ومعروف','فرص في المقاولات والخليج','معدل قبول أقل من هندسات كثيرة'],
+  cons:['مشبعة في التعيين الحكومي','العمل الميداني مرهق','الدخل مرتبط بحركة الإنشاءات']},
+ {id:'bus',name:'إدارة الأعمال',cats:['biz'],status:'stag',
+  unis:[['الهاشمية',80.1],['مؤتة',65.1]],
+  desc:'تأهيل في الإدارة والتنظيم والموارد البشرية والمالية وريادة الأعمال.',
+  cmp:'تخصص عام بمعدلات قبول منخفضة نسبيًا، ويحتاج تخصصًا فرعيًا ومهارات إضافية.',
+  pros:['معدلات قبول منخفضة نسبيًا','مرونة في اختيار المسار','مناسب لريادة الأعمال'],
+  cons:['راكد في التعيين الحكومي','عام ويحتاج مهارات إضافية','منافسة كبيرة بين الخريجين']},
+ {id:'french',name:'اللغة الفرنسية وآدابها',cats:['lang'],status:'stag',
+  unis:[['الأردنية',79.8]],
+  desc:'دراسة اللغة والأدب الفرنسي والترجمة والثقافة الفرنكوفونية.',
+  cmp:'تخصص لغوي نادر نسبيًا يفتح فرصًا في الترجمة والمنظمات، لكن اللغات الأجنبية راكدة حكوميًا.',
+  pros:['لغة ثانية مميزة في السوق','فرص في المنظمات والسفارات','معدل قبول أقل'],
+  cons:['اللغات الأجنبية راكدة حكوميًا','فرص عمل محلية محدودة','يحتاج دعمًا بمهارات أخرى']},
+ {"id": "medlab", "name": "العلوم الطبية المخبرية", "cats": ["health"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 86.5], ["العلوم والتكنولوجيا", 85.8], ["مؤتة", 83.0]], "desc": "إجراء التحاليل المخبرية وتشخيص الأمراض عبر فحص عينات الدم والأنسجة والأحياء الدقيقة.", "cmp": "تخصص صحي يعتمد عليه الأطباء في التشخيص، وفرصه في المستشفيات والمختبرات الخاصة جيدة.", "pros": ["دور أساسي في التشخيص الطبي", "فرص في المستشفيات والمختبرات الخاصة", "معدل أقل من الطب وطب الأسنان"], "cons": ["عمل مخبري روتيني ومتكرر", "تعيين حكومي تنافسي", "يتطلب دقة عالية"]},
+ {"id": "radio", "name": "التصوير الإشعاعي", "cats": ["health"], "status": "sat", "est": true, "approx": true, "unis": [["العلوم والتكنولوجيا", 87.0], ["الحسين بن طلال", 85.1]], "desc": "استخدام الأشعة والرنين المغناطيسي والتصوير المقطعي لتصوير الجسم والمساعدة على التشخيص.", "cmp": "مجال صحي تقني مرتبط بالأجهزة الحديثة، وفرصه مرتبطة بالمستشفيات والمراكز التشخيصية.", "pros": ["عمل مع أجهزة تقنية حديثة", "مراكز تشخيصية خاصة كثيرة", "مدة دراسة قصيرة نسبيًا"], "cons": ["التعرض للإشعاع يتطلب التزامًا بإجراءات السلامة", "جامعات محدودة تدرّسه", "تشبّع محتمل في التعيين"]},
+ {"id": "ot", "name": "العلاج الوظيفي", "cats": ["health"], "status": "demand", "est": true, "approx": true, "unis": [["الأردنية", 87.0], ["العلوم والتكنولوجيا", 86.0]], "desc": "مساعدة المرضى وذوي الإعاقة على استعادة مهارات الحياة اليومية والعمل بعد الإصابة أو المرض.", "cmp": "تخصص إنساني صحي ينمو الطلب عليه محليًا وإقليميًا في مراكز التأهيل.", "pros": ["طلب متزايد في مراكز التأهيل", "عمل إنساني ذو أثر مباشر", "فرص عمل في الخليج"], "cons": ["جهد بدني ونفسي", "جامعات قليلة تدرّسه", "معدل قبول مرتفع نسبيًا"]},
+ {"id": "resp", "name": "العلاج التنفسي", "cats": ["health"], "status": "demand", "est": true, "approx": true, "unis": [["الأردنية", 84.0], ["العلوم والتكنولوجيا", 83.0]], "desc": "رعاية مرضى الجهاز التنفسي وإدارة أجهزة التنفس الاصطناعي في العناية المركزة والطوارئ.", "cmp": "تخصص حيوي في العناية المركزة، ومطلوب في المستشفيات خاصة بعد توسع وحدات العناية.", "pros": ["دور حاسم في العناية المركزة", "طلب مستمر في المستشفيات", "رواتب جيدة في الخليج"], "cons": ["بيئة عمل ضاغطة", "مناوبات ليلية", "عدد الجامعات محدود"]},
+ {"id": "nutr", "name": "التغذية والتصنيع الغذائي", "cats": ["health"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 80.0], ["العلوم والتكنولوجيا", 79.0], ["مؤتة", 75.0]], "desc": "دراسة الغذاء والتغذية السليمة وتصميم الأنظمة الغذائية وسلامة الغذاء وتصنيعه.", "cmp": "مجال صحي بمعدل أقل من الطبية، ويجمع بين العيادات والصناعات الغذائية.", "pros": ["معدل قبول معتدل", "فرص في العيادات والمصانع", "وعي صحي متزايد"], "cons": ["منافسة على الوظائف", "التعيين الحكومي محدود", "يحتاج خبرة لفتح عيادة"]},
+ {"id": "midw", "name": "القبالة (التوليد)", "cats": ["health"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 82.0], ["العلوم والتكنولوجيا", 80.0]], "desc": "رعاية المرأة الحامل أثناء الحمل والولادة وما بعدها ضمن الفريق الصحي. القبول فيها غالبًا للإناث.", "cmp": "مهنة صحية متخصصة بفرص ثابتة في مستشفيات الولادة والمراكز الصحية.", "pros": ["فرص ثابتة في مستشفيات الولادة", "عمل إنساني", "تدريب سريري مبكر"], "cons": ["مخصصة غالبًا للإناث", "مناوبات ليلية", "عدد الجامعات محدود"]},
+ {"id": "vet", "name": "الطب البيطري", "cats": ["health"], "status": "sat", "est": true, "approx": true, "unis": [["العلوم والتكنولوجيا", 90.0]], "desc": "تشخيص أمراض الحيوان وعلاجها والصحة العامة البيطرية ورقابة الأغذية الحيوانية.", "cmp": "تخصص نادر في الأردن بمعدل مرتفع نسبيًا، وفرصه بين العيادات والقطاع الزراعي.", "pros": ["تخصص نادر", "إمكانية فتح عيادة", "مجالات بحثية وزراعية متنوعة"], "cons": ["جامعة واحدة تقريبًا تدرّسه", "سنوات دراسة طويلة", "دخل متفاوت"]},
+ {"id": "se", "name": "هندسة البرمجيات", "cats": ["tech", "eng"], "status": "demand", "est": true, "approx": true, "unis": [["الأردنية", 92.0], ["العلوم والتكنولوجيا", 90.0], ["الهاشمية", 86.0], ["اليرموك", 84.0]], "desc": "تصميم وتطوير وصيانة أنظمة البرمجيات الكبيرة بمنهجيات هندسية وإدارة المشاريع التقنية.", "cmp": "من أكثر التخصصات التقنية طلبًا في سوق العمل الحر والشركات الناشئة.", "pros": ["طلب عالمي مرتفع", "إمكانية العمل عن بُعد", "رواتب مرتفعة"], "cons": ["منافسة كبيرة", "تغير سريع في التقنيات", "معدل قبول مرتفع"]},
+ {"id": "ai", "name": "علم البيانات والذكاء الاصطناعي", "cats": ["tech"], "status": "demand", "est": true, "approx": true, "unis": [["الأردنية", 93.0], ["العلوم والتكنولوجيا", 91.0], ["آل البيت", 86.45], ["اليرموك", 85.0]], "desc": "تحليل البيانات وبناء نماذج تعلّم الآلة والأنظمة الذكية في مختلف القطاعات.", "cmp": "تخصص حديث يتوسع الطلب عليه سريعًا، ويحتاج أساسًا قويًا في الرياضيات والبرمجة.", "pros": ["طلب متنامٍ عالميًا", "مجالات تطبيق واسعة", "فرص بحثية وريادية"], "cons": ["يتطلب رياضيات قوية", "تخصص جديد وخطط متفاوتة", "معدل قبول مرتفع"]},
+ {"id": "cis", "name": "نظم المعلومات الحاسوبية", "cats": ["tech"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 88.0], ["اليرموك", 84.0], ["مؤتة", 80.0]], "desc": "ربط التقنية بحاجات المؤسسات: قواعد البيانات وتحليل النظم وإدارة المعلومات.", "cmp": "أسهل دخولًا من علم الحاسوب وهندسته، ويفتح باب العمل في المؤسسات.", "pros": ["معدل أقل من هندسة الحاسوب", "مناسب للعمل في المؤسسات", "قاعدة جيدة للانتقال لمسارات التقنية"], "cons": ["منافسة من تخصصات الحاسوب", "أقل عمقًا برمجيًا", "تشبّع في التعيين الحكومي"]},
+ {"id": "comm", "name": "هندسة الاتصالات", "cats": ["eng"], "status": "sat", "est": true, "approx": true, "unis": [["العلوم والتكنولوجيا", 88.0], ["اليرموك", 82.0], ["مؤتة", 80.0]], "desc": "تصميم شبكات الاتصال اللاسلكية والألياف والأنظمة الرقمية وإنترنت الأشياء.", "cmp": "تخصص هندسي مرتبط بشركات الاتصالات وبنية الإنترنت.", "pros": ["شركات اتصالات كبيرة في المنطقة", "ارتباط بالتقنيات الحديثة", "مجال واسع"], "cons": ["رياضيات وفيزياء مكثفة", "تشبّع في بعض الفترات", "تنافس مع هندسة الكهرباء"]},
+ {"id": "biomed", "name": "الهندسة الطبية الحيوية", "cats": ["eng", "health"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 92.0], ["العلوم والتكنولوجيا", 90.0]], "desc": "تصميم وصيانة الأجهزة الطبية وتطوير التقنيات التشخيصية والعلاجية.", "cmp": "تخصص يجمع بين الهندسة والطب بمعدل مرتفع نسبيًا.", "pros": ["يجمع بين الهندسة والطب", "فرص في المستشفيات وشركات الأجهزة", "مجال بحثي واعد"], "cons": ["فرص محلية محدودة", "معدل قبول مرتفع", "عدد الجامعات قليل"]},
+ {"id": "aero", "name": "هندسة الطيران", "cats": ["eng"], "status": "sat", "est": true, "approx": true, "unis": [["العلوم والتكنولوجيا", 88.0]], "desc": "تصميم الطائرات وأنظمتها وصيانتها والديناميكا الهوائية.", "cmp": "تخصص دقيق مرتبط بشركات الطيران والصيانة، وسوقه محدود محليًا.", "pros": ["تخصص مميز ونادر", "فرص في الطيران والصيانة", "ارتباط بقطاع حيوي"], "cons": ["سوق محلي محدود", "يتطلب سفرًا غالبًا", "جامعة واحدة تقريبًا"]},
+ {"id": "renew", "name": "هندسة الطاقة المتجددة", "cats": ["eng"], "status": "demand", "est": true, "approx": true, "unis": [["الطفيلة التقنية", 80.0], ["الحسين بن طلال", 80.0]], "desc": "تصميم وتشغيل أنظمة الطاقة الشمسية والرياح وكفاءة الطاقة.", "cmp": "الأردن من الدول النشطة في الطاقة المتجددة، مما يدعم الطلب على هذا التخصص.", "pros": ["قطاع نامٍ محليًا", "معدل قبول معتدل", "ارتباط بالاستدامة"], "cons": ["اعتماد على المشاريع الاستثمارية", "عدد الجامعات محدود", "قد يتأثر بتغير السياسات"]},
+ {"id": "econ", "name": "علم الاقتصاد", "cats": ["biz"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 80.0], ["الهاشمية", 78.0], ["اليرموك", 75.0]], "desc": "دراسة سلوك الأسواق والسياسات الاقتصادية والتحليل الكمي للبيانات المالية.", "cmp": "تخصص تحليلي مرن يفتح الباب للمصارف والمؤسسات والبحث.", "pros": ["مهارات تحليلية مطلوبة", "مجالات عمل متنوعة", "أساس للدراسات العليا"], "cons": ["رياضيات وإحصاء مكثف", "فرص تعيين محدودة", "يحتاج تخصصًا إضافيًا"]},
+ {"id": "fin", "name": "التمويل والمصارف", "cats": ["biz"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 84.0], ["اليرموك", 79.0], ["آل البيت", 70.0]], "desc": "إدارة الاستثمار والتمويل والعمل المصرفي وتحليل المخاطر.", "cmp": "تخصص مرتبط بالبنوك وشركات الاستثمار والتأمين.", "pros": ["فرص في البنوك والشركات", "رواتب جيدة", "شهادات مهنية مكملة"], "cons": ["منافسة على الوظائف", "يتطلب شهادات إضافية", "حساس للدورات الاقتصادية"]},
+ {"id": "mis", "name": "نظم المعلومات الإدارية", "cats": ["biz", "tech"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 82.0], ["الهاشمية", 80.0], ["اليرموك", 78.0]], "desc": "ربط الإدارة بالتقنية: تحليل النظم وإدارة قواعد البيانات في المؤسسات.", "cmp": "تخصص وسطي بين الأعمال والتقنية بمعدل معتدل.", "pros": ["يجمع الإدارة والتقنية", "مطلوب في الشركات", "معدل أقل من الحاسوب"], "cons": ["لا يغني عن البرمجة المتعمقة", "منافسة مع تخصصات أخرى", "تعيين حكومي محدود"]},
+ {"id": "fintech", "name": "التكنولوجيا المالية", "cats": ["biz", "tech"], "status": "demand", "est": true, "approx": true, "unis": [["الأردنية", 85.0], ["آل البيت", 78.1]], "desc": "تقنيات الدفع الإلكتروني والعملات الرقمية وتحليل البيانات في الخدمات المالية.", "cmp": "تخصص حديث يتوافق مع توجه البنوك نحو الرقمنة.", "pros": ["مجال جديد ومتنامٍ", "يجمع المال والتقنية", "طلب من البنوك الرقمية"], "cons": ["خطط دراسية حديثة", "خريجون قليلون وسوق غير مستقر", "قد يحتاج مهارات برمجة"]},
+ {"id": "math", "name": "الرياضيات", "cats": ["sci"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 70.0], ["اليرموك", 68.0], ["مؤتة", 66.0]], "desc": "دراسة التحليل والجبر والإحصاء والاحتمالات، وهي أساس كثير من العلوم والتقنية.", "cmp": "تخصص نظري بمعدل قبول معتدل، ويؤهل للتدريس أو لتخصصات البيانات والمالية.", "pros": ["معدل قبول معتدل", "أساس قوي للبيانات والذكاء الاصطناعي", "مجالات دراسات عليا متنوعة"], "cons": ["فرص مباشرة محدودة", "تجريد عالٍ", "التعيين الحكومي في التدريس مزدحم"]},
+ {"id": "phys", "name": "الفيزياء", "cats": ["sci"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 68.0], ["اليرموك", 66.0], ["مؤتة", 65.0]], "desc": "دراسة قوانين الطبيعة والمادة والطاقة وتطبيقاتها في التقنية والطب.", "cmp": "تخصص علمي بحثي يناسب محبي التحليل والتجريب.", "pros": ["معدل قبول معتدل", "فرص في التعليم والأبحاث", "باب للطاقة والتقنيات الحديثة"], "cons": ["فرص وظيفية محدودة", "يحتاج دراسات عليا غالبًا", "رياضيات مكثفة"]},
+ {"id": "chemi", "name": "الكيمياء", "cats": ["sci"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 72.0], ["العلوم والتكنولوجيا", 70.0], ["اليرموك", 68.0]], "desc": "دراسة تركيب المواد وتفاعلاتها وتطبيقاتها في الصناعة والدواء والبيئة.", "cmp": "تخصص علمي يغذي الصناعات الدوائية والكيميائية والمختبرات.", "pros": ["فرص في الصناعات والمختبرات", "معدل معتدل", "قاعدة لتخصصات الصيدلة والبيئة"], "cons": ["راتب بداية متواضع", "مختبرات مكثفة", "منافسة على الوظائف"]},
+ {"id": "bio", "name": "علوم الحياة", "cats": ["sci"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 78.0], ["العلوم والتكنولوجيا", 76.0], ["اليرموك", 72.0]], "desc": "دراسة الكائنات الحية والوراثة والأحياء الدقيقة والبيئة، وتمهّد للتقنية الحيوية.", "cmp": "تخصص علمي واسع يفتح الباب للمختبرات والبحث والدراسات العليا.", "pros": ["مجال واسع ومتجدد", "يمهّد للطب والتقنية الحيوية", "معدل معتدل"], "cons": ["فرص مباشرة محدودة", "يحتاج دراسات عليا", "منافسة على الوظائف"]},
+ {"id": "primary", "name": "معلم صف", "cats": ["edu"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 82.0], ["اليرموك", 80.0], ["آل البيت", 75.0], ["مؤتة", 74.0]], "desc": "إعداد معلمي الصفوف الأساسية الأولى وتدريبهم على أساليب التعليم والتقويم.", "cmp": "تخصص تربوي ذو فرص ثابتة في التعليم، مع زحام على التعيين الحكومي.", "pros": ["مجال إنساني ثابت", "إجازات منتظمة", "فرص في المدارس الخاصة"], "cons": ["زحام في التعيين الحكومي", "راتب بداية متواضع", "ضغط مهني"]},
+ {"id": "psy", "name": "علم النفس", "cats": ["edu"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 77.0], ["اليرموك", 72.0], ["الهاشمية", 70.0]], "desc": "دراسة السلوك والعمليات العقلية والإرشاد النفسي والتربوي.", "cmp": "تخصص إنساني يحتاج غالبًا دراسات عليا للعمل الإكلينيكي.", "pros": ["اهتمام متزايد بالصحة النفسية", "مجالات الإرشاد والموارد البشرية", "معدل معتدل"], "cons": ["يحتاج ماجستير غالبًا", "ترخيص مهني محدود", "منافسة كبيرة"]},
+ {"id": "sw", "name": "الخدمة الاجتماعية", "cats": ["edu"], "status": "sat", "est": true, "approx": true, "unis": [["البلقاء التطبيقية", 76.2], ["الأردنية", 72.0], ["مؤتة", 68.0]], "desc": "العمل مع الأفراد والأسر والمجتمعات لحل المشكلات الاجتماعية ودعم الفئات المحتاجة.", "cmp": "تخصص إنساني يرتبط بالوزارات والمنظمات والمدارس.", "pros": ["فرص في الوزارات والمنظمات", "معدل معتدل", "عمل ذو أثر مجتمعي"], "cons": ["رواتب متواضعة", "ضغط نفسي", "تعيين حكومي محدود"]},
+ {"id": "sped", "name": "التربية الخاصة", "cats": ["edu"], "status": "demand", "est": true, "approx": true, "unis": [["آل البيت", 82.95], ["الأردنية", 80.0], ["اليرموك", 76.0]], "desc": "إعداد معلمين لتدريس ذوي الاحتياجات الخاصة وصعوبات التعلم وتأهيلهم.", "cmp": "تخصص ينمو الطلب عليه مع التوسع في الدمج التعليمي ومراكز الدعم.", "pros": ["طلب متزايد على المختصين", "عمل إنساني", "فرص في المراكز الخاصة"], "cons": ["يتطلب صبرًا وجهدًا نفسيًا", "عدد الجامعات محدود", "معدل قبول متوسط إلى مرتفع"]},
+ {"id": "pol", "name": "العلوم السياسية", "cats": ["edu", "law"], "status": "stag", "est": true, "approx": true, "unis": [["آل البيت", 79.2], ["الأردنية", 76.0], ["اليرموك", 70.0]], "desc": "دراسة النظم السياسية والعلاقات الدولية والسياسات العامة.", "cmp": "تخصص نظري يؤهل للعمل الدبلوماسي والأبحاث والإعلام والمنظمات.", "pros": ["مجالات المنظمات والدبلوماسية", "مهارات تحليلية وكتابية", "معدل متوسط"], "cons": ["تعيين حكومي راكد", "يتطلب دراسات عليا للتنافس", "سوق عمل محدود"]},
+ {"id": "arabic", "name": "اللغة العربية وآدابها", "cats": ["lang"], "status": "sat", "est": true, "approx": true, "unis": [["الحسين بن طلال", 73.55], ["الأردنية", 72.0], ["اليرموك", 70.0]], "desc": "دراسة النحو والصرف والأدب والنقد والبلاغة وعلوم اللغة.", "cmp": "تخصص لغوي أساسي للتعليم والإعلام والتحرير والبحث.", "pros": ["معدل قبول معتدل", "فرص في التعليم والإعلام", "أساس للدراسات العليا"], "cons": ["تعيين حكومي مزدحم", "رواتب متواضعة", "منافسة على الوظائف"]},
+ {"id": "trans", "name": "الترجمة", "cats": ["lang"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 80.0], ["اليرموك", 78.0], ["البلقاء التطبيقية", 75.0]], "desc": "ترجمة النصوص تحريريًا وفوريًا بين العربية ولغات أخرى مع التدريب على المصطلحات المتخصصة.", "cmp": "تخصص لغوي مهاري تتوسع فيه الفرص مع الاستعانة بالعمل الحر والمنظمات.", "pros": ["فرص عمل حر", "مطلوب في المنظمات الدولية", "مهارة لغوية مفيدة"], "cons": ["منافسة مع أدوات الترجمة الآلية", "دخل متفاوت", "يتطلب إتقان لغتين"]},
+ {"id": "media", "name": "الصحافة والإعلام", "cats": ["lang"], "status": "stag", "est": true, "approx": true, "unis": [["اليرموك", 79.0], ["الهاشمية", 75.0]], "desc": "العمل الصحفي والإذاعي والمرئي والتحرير ومهارات الإنتاج الرقمي.", "cmp": "مجال إبداعي يتغير سريعًا مع الإعلام الرقمي، وفرصه تعتمد على المهارة والموهبة.", "pros": ["مجال إبداعي", "فرص في الإعلام الرقمي", "تدريب عملي متنوع"], "cons": ["سوق مزدحم", "دخل غير مستقر", "اعتماد على المهارة الشخصية"]},
+ {"id": "sharia", "name": "الشريعة", "cats": ["law"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 75.0], ["اليرموك", 70.0], ["آل البيت", 68.0]], "desc": "دراسة الفقه وأصوله والقضاء الشرعي والعلوم الدينية، وتؤهل للعمل في القضاء الشرعي والإفتاء والتدريس.", "cmp": "تخصص ديني قانوني ذو مسارات وظيفية محددة في المؤسسات الدينية والقضاء.", "pros": ["فرص في القضاء الشرعي والأوقاف", "معدل معتدل", "تخصص ذو طابع قيمي"], "cons": ["مسارات وظيفية محدودة", "تعيين حكومي مزدحم", "يحتاج دراسات عليا للترقي"]},
+ {"id": "fiqh", "name": "الفقه وأصوله", "cats": ["law"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 72.0], ["اليرموك", 68.0], ["آل البيت", 66.0]], "desc": "دراسة الأحكام الشرعية ومصادرها وقواعد استنباطها والفقه المقارن.", "cmp": "تخصص شرعي مرتبط بالإفتاء والقضاء الشرعي والتدريس.", "pros": ["مسارات في الإفتاء والقضاء الشرعي", "معدل قبول معتدل", "أساس للدراسات العليا"], "cons": ["تعيين حكومي محدود", "مسارات وظيفية ضيقة", "يحتاج دراسات عليا للتميّز"]},
+ {"id": "usul", "name": "أصول الدين", "cats": ["law"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 70.0], ["اليرموك", 66.0], ["مؤتة", 65.0]], "desc": "دراسة العقيدة والتفسير والحديث والدعوة وعلوم القرآن.", "cmp": "تخصص شرعي يؤهل للتدريس والوعظ والبحث الشرعي.", "pros": ["فرص في وزارة الأوقاف والتعليم", "معدل قبول معتدل", "تخصص ذو طابع قيمي"], "cons": ["سوق عمل محدود", "تنافس على الوظائف الحكومية", "دخل متواضع غالبًا"]},
+ {"id": "islamic", "name": "الدراسات الإسلامية", "cats": ["law"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 70.0], ["الحسين بن طلال", 68.0]], "desc": "برنامج يجمع بين العلوم الشرعية والدراسات الحضارية والفكرية الإسلامية.", "cmp": "تخصص أوسع من الشريعة التخصصية، ويناسب التدريس والعمل في المؤسسات الدينية.", "pros": ["معدل قبول معتدل", "تنوع في المساقات", "فرص في الأوقاف والتعليم"], "cons": ["فرص محدودة خارج القطاع الديني", "تعيين حكومي مزدحم", "يحتاج مهارات إضافية"]},
+ {"id": "intlrel", "name": "العلاقات الدولية والدبلوماسية", "cats": ["law", "edu"], "status": "stag", "est": true, "approx": true, "unis": [["الأردنية", 80.0], ["اليرموك", 72.0]], "desc": "دراسة السياسة الخارجية والقانون الدولي والمنظمات الدولية والتفاوض.", "cmp": "تخصص يؤهل للعمل في الخارجية والمنظمات والأبحاث، والمنافسة عليه عالية.", "pros": ["مجالات المنظمات والدبلوماسية", "تطوير مهارات التحليل والتفاوض", "يتيح العمل الدولي"], "cons": ["وظائف محدودة", "يتطلب لغات قوية", "تعيين حكومي راكد"]},
+ {"id": "stat", "name": "الإحصاء", "cats": ["sci", "biz"], "status": "demand", "est": true, "approx": true, "unis": [["الأردنية", 75.0], ["اليرموك", 70.0], ["مؤتة", 66.0]], "desc": "جمع البيانات وتحليلها والنمذجة الاحتمالية واتخاذ القرار بناءً على الأرقام.", "cmp": "تخصص كمي يزداد الطلب عليه مع نمو علم البيانات.", "pros": ["طلب متزايد على محللي البيانات", "قاعدة قوية للذكاء الاصطناعي", "فرص في الصحة والمصارف"], "cons": ["رياضيات مكثفة", "يحتاج برمجة", "تعيين حكومي محدود"]},
+ {"id": "geol", "name": "الجيولوجيا وعلوم الأرض", "cats": ["sci"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 70.0], ["اليرموك", 66.0], ["الحسين بن طلال", 64.0]], "desc": "دراسة تركيب الأرض والمعادن والمياه الجوفية والموارد الطبيعية.", "cmp": "تخصص ميداني مرتبط بالتعدين والمياه والبيئة.", "pros": ["فرص في التعدين والمياه", "عمل ميداني متنوع", "معدل قبول معتدل"], "cons": ["سوق محلي محدود", "عمل خارج المكتب وظروف شاقة", "دخل متفاوت"]},
+ {"id": "micro", "name": "الأحياء الدقيقة", "cats": ["sci"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 78.0], ["العلوم والتكنولوجيا", 77.0], ["اليرموك", 72.0]], "desc": "دراسة البكتيريا والفيروسات والفطريات ودورها في الصحة والغذاء والصناعة.", "cmp": "تخصص مخبري يخدم المستشفيات والصناعات الدوائية والغذائية.", "pros": ["فرص في المختبرات والمصانع", "يمهّد لدراسات عليا", "معدل قبول معتدل إلى مرتفع"], "cons": ["منافسة على الوظائف", "عمل مخبري دقيق", "التعيين الحكومي محدود"]},
+ {"id": "biotech", "name": "التكنولوجيا الحيوية", "cats": ["sci"], "status": "demand", "est": true, "approx": true, "unis": [["الأردنية", 82.0], ["العلوم والتكنولوجيا", 80.0]], "desc": "تطبيق علم الأحياء في الطب والزراعة والصناعة، مثل الهندسة الوراثية وإنتاج اللقاحات.", "cmp": "مجال حديث يتوسع مع نمو الصناعات الدوائية والبحث العلمي.", "pros": ["مجال متنامٍ عالميًا", "فرص بحثية وصناعية", "يمهّد لدراسات عليا"], "cons": ["سوق محلي محدود", "يحتاج دراسات عليا غالبًا", "معدل قبول مرتفع نسبيًا"]},
+ {"id": "biochem", "name": "الكيمياء الحيوية", "cats": ["sci"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 80.0], ["اليرموك", 72.0]], "desc": "دراسة التفاعلات الكيميائية داخل الكائنات الحية، وهي أساس الطب الحيوي والصيدلة.", "cmp": "تخصص مخبري يربط الكيمياء بالأحياء ويمهّد لدراسة الطب أو الأبحاث.", "pros": ["قاعدة جيدة للطب والصيدلة", "مجالات بحث واسعة", "معدل قبول معتدل إلى مرتفع"], "cons": ["فرص مباشرة محدودة", "يحتاج دراسات عليا", "مختبرات مكثفة"]},
+ {"id": "it", "name": "تكنولوجيا المعلومات", "cats": ["tech"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 88.0], ["اليرموك", 82.0], ["الهاشمية", 80.0], ["مؤتة", 78.0]], "desc": "إدارة البنية التقنية وقواعد البيانات والشبكات ودعم أنظمة المؤسسات.", "cmp": "تخصص تقني أقل عمقًا برمجيًا من علم الحاسوب، وفرصه واسعة في المؤسسات.", "pros": ["فرص في معظم المؤسسات", "معدل أقل من هندسة الحاسوب", "مسارات متنوعة"], "cons": ["منافسة من تخصصات الحاسوب", "يحتاج شهادات مهنية", "تشبّع في التعيين الحكومي"]},
+ {"id": "mm", "name": "الوسائط المتعددة والرسوم الحاسوبية", "cats": ["tech"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 84.0], ["الهاشمية", 78.0]], "desc": "تصميم الرسوم والرسوم المتحركة وتطوير الألعاب والمحتوى التفاعلي.", "cmp": "تخصص إبداعي تقني، وفرصه تعتمد على محفظة الأعمال والمهارة.", "pros": ["يجمع الإبداع والتقنية", "فرص عمل حر", "طلب على المحتوى الرقمي"], "cons": ["دخل يعتمد على الأعمال المنجزة", "منافسة عالمية", "يحتاج تطوير مهارات ذاتي"]},
+ {"id": "netw", "name": "شبكات الحاسوب", "cats": ["tech"], "status": "sat", "est": true, "approx": true, "unis": [["العلوم والتكنولوجيا", 86.0], ["اليرموك", 80.0], ["الهاشمية", 76.0]], "desc": "تصميم الشبكات وإدارتها وتأمينها وتشغيل الخوادم والبنية التحتية.", "cmp": "تخصص عملي مطلوب في شركات الاتصالات والمؤسسات.", "pros": ["مطلوب في شركات الاتصالات", "شهادات مهنية معروفة", "مجال عملي"], "cons": ["يتطلب مواكبة تقنية", "عمل تشغيلي ومناوبات", "منافسة على الوظائف"]},
+ {"id": "iot", "name": "الحوسبة السحابية وإنترنت الأشياء", "cats": ["tech"], "status": "demand", "est": true, "approx": true, "unis": [["الأردنية", 85.0], ["آل البيت", 78.0]], "desc": "تطوير أنظمة السحابة والأجهزة المتصلة والمدن الذكية.", "cmp": "مجال حديث يتوسع مع الرقمنة وتبني الحلول السحابية.", "pros": ["مجال حديث ومتنامٍ", "طلب من الشركات التقنية", "يربط البرمجيات بالأجهزة"], "cons": ["خطط دراسية جديدة", "عدد الجامعات محدود", "يحتاج تعلمًا مستمرًا"]},
+ {"id": "kg", "name": "رياض الأطفال", "cats": ["edu"], "status": "sat", "est": true, "approx": true, "unis": [["اليرموك", 76.0], ["الأردنية", 78.0], ["مؤتة", 70.0]], "desc": "إعداد معلمي ومعلمات الطفولة المبكرة وأساليب تعليم الأطفال قبل المدرسة.", "cmp": "تخصص تربوي ذو طلب في الحضانات والروضات الخاصة.", "pros": ["طلب في الروضات الخاصة", "عمل إنساني", "معدل قبول معتدل"], "cons": ["رواتب متواضعة", "القبول فيه للإناث غالبًا", "تعيين حكومي محدود"]},
+ {"id": "pe", "name": "التربية الرياضية", "cats": ["edu"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 72.0], ["اليرموك", 70.0], ["مؤتة", 66.0]], "desc": "إعداد معلمي التربية البدنية والمدربين وعلوم الرياضة والصحة.", "cmp": "تخصص يجمع بين التدريس والتدريب الرياضي والصحة العامة.", "pros": ["مجال نشط وصحي", "فرص في المدارس والنوادي", "معدل قبول معتدل"], "cons": ["منافسة على الوظائف", "دخل متفاوت", "قد يحتاج مهارات بدنية"]},
+ {"id": "couns", "name": "الإرشاد والصحة النفسية", "cats": ["edu"], "status": "demand", "est": true, "approx": true, "unis": [["الأردنية", 76.0], ["اليرموك", 72.0], ["آل البيت", 70.0]], "desc": "تدريب المرشدين النفسيين والتربويين على الدعم النفسي في المدارس والمؤسسات.", "cmp": "تخصص يتزايد الاهتمام به مع الوعي بالصحة النفسية.", "pros": ["وعي متزايد بالصحة النفسية", "فرص في المدارس والمنظمات", "معدل قبول معتدل"], "cons": ["يحتاج ماجستيرًا غالبًا", "ضغط نفسي في العمل", "ترخيص مهني محدود"]},
+ {"id": "socio", "name": "علم الاجتماع", "cats": ["edu"], "status": "stag", "est": true, "approx": true, "unis": [["الأردنية", 70.0], ["اليرموك", 66.0], ["مؤتة", 64.0]], "desc": "دراسة المجتمع والأسرة والظواهر الاجتماعية وأساليب البحث الاجتماعي.", "cmp": "تخصص نظري يناسب العمل في المنظمات والبحث والتنمية الاجتماعية.", "pros": ["معدل قبول منخفض نسبيًا", "فرص في المنظمات والبحث", "أساس لدراسات عليا"], "cons": ["تعيين حكومي راكد", "رواتب متواضعة", "سوق عمل محدود"]},
+ {"id": "hist", "name": "التاريخ", "cats": ["edu"], "status": "stag", "est": true, "approx": true, "unis": [["الأردنية", 66.0], ["اليرموك", 64.0], ["مؤتة", 62.0]], "desc": "دراسة تاريخ الحضارات والمنطقة والأردن، ومناهج البحث التاريخي.", "cmp": "تخصص نظري يناسب التدريس والبحث والعمل في المتاحف والآثار.", "pros": ["معدل قبول منخفض", "فرص في التعليم والمتاحف", "مهارات بحث وكتابة"], "cons": ["وظائف محدودة", "تعيين حكومي راكد", "رواتب متواضعة"]},
+ {"id": "geog", "name": "الجغرافيا", "cats": ["edu"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 66.0], ["اليرموك", 64.0], ["الهاشمية", 62.0]], "desc": "دراسة المكان والسكان والمناخ ونظم المعلومات الجغرافية.", "cmp": "تخصص يجمع بين العلوم الاجتماعية والتقنية الجغرافية.", "pros": ["مجال نظم المعلومات الجغرافية", "معدل قبول منخفض", "فرص في التخطيط والبيئة"], "cons": ["وظائف محدودة", "منافسة على التعيين", "يحتاج مهارات تقنية إضافية"]},
+ {"id": "pr", "name": "العلاقات العامة والاتصال", "cats": ["lang", "biz"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 80.0], ["اليرموك", 78.0], ["الهاشمية", 74.0]], "desc": "إدارة صورة المؤسسات والتواصل مع الجمهور والإعلام والحملات الاتصالية.", "cmp": "تخصص مرتبط بالشركات والمنظمات والإعلام، ويتطلب مهارات تواصل قوية.", "pros": ["مجالات عمل متنوعة", "مهارات تواصل مطلوبة", "فرص في القطاع الخاص"], "cons": ["منافسة كبيرة", "دخل متفاوت", "تعتمد الفرص على الخبرة"]},
+ {"id": "tvb", "name": "الإذاعة والتلفزيون", "cats": ["lang"], "status": "stag", "est": true, "approx": true, "unis": [["اليرموك", 76.0], ["الهاشمية", 72.0]], "desc": "الإنتاج الإذاعي والتلفزيوني والتحرير والإخراج وتقديم البرامج.", "cmp": "مجال إبداعي ينافس فيه الإعلام الرقمي، وتحدد فرصه المهارة والمحفظة.", "pros": ["تدريب عملي في الاستوديو", "مجال إبداعي", "مهارات إنتاج مطلوبة"], "cons": ["سوق عمل ضيق", "دخل غير مستقر", "منافسة مع الإعلام الرقمي"]},
+ {"id": "digmedia", "name": "الإعلام الرقمي", "cats": ["lang", "tech"], "status": "demand", "est": true, "approx": true, "unis": [["الأردنية", 80.0], ["اليرموك", 77.0]], "desc": "إنتاج المحتوى الرقمي وإدارة المنصات الاجتماعية وصحافة البيانات.", "cmp": "تخصص حديث يلبّي حاجة المؤسسات إلى المحتوى الرقمي.", "pros": ["طلب على صنّاع المحتوى", "فرص عمل حر", "يجمع الإعلام والتقنية"], "cons": ["منافسة عالمية", "يعتمد على المهارة الشخصية", "خطط دراسية حديثة"]},
+ {"id": "pubh", "name": "الصحة العامة", "cats": ["health"], "status": "demand", "est": true, "approx": true, "unis": [["الأردنية", 78.0], ["العلوم والتكنولوجيا", 77.0], ["مؤتة", 72.0]], "desc": "الوقاية من الأمراض وتعزيز الصحة المجتمعية والترصد الوبائي وإدارة البرامج الصحية.", "cmp": "تخصص صحي غير سريري يعمل في الوزارات والمنظمات والمستشفيات.", "pros": ["فرص في المنظمات والوزارات", "أقل ضغطًا من العمل السريري", "طلب بعد الجائحة"], "cons": ["رواتب أقل من التخصصات السريرية", "تعيين حكومي محدود", "يحتاج دراسات عليا للتميّز"]},
+ {"id": "slp", "name": "علاج النطق واللغة", "cats": ["health"], "status": "demand", "est": true, "approx": true, "unis": [["الأردنية", 84.0], ["العلوم والتكنولوجيا", 83.0]], "desc": "تقييم وعلاج اضطرابات النطق والتخاطب والبلع عند الأطفال والكبار.", "cmp": "تخصص صحي نادر يتزايد الطلب عليه في مراكز التأهيل والمدارس.", "pros": ["تخصص نادر ومطلوب", "عمل إنساني ذو أثر", "فرص في الخليج"], "cons": ["جامعات قليلة تدرّسه", "يتطلب صبرًا", "معدل قبول مرتفع نسبيًا"]},
+ {"id": "optom", "name": "البصريات وفحص النظر", "cats": ["health"], "status": "sat", "est": true, "approx": true, "unis": [["العلوم والتكنولوجيا", 85.0], ["الأردنية", 86.0]], "desc": "فحص النظر وتصحيح عيوب الإبصار وصرف النظارات والعدسات.", "cmp": "تخصص صحي يتيح العمل في العيادات ومراكز البصريات وفتح مركز خاص.", "pros": ["إمكانية العمل الخاص", "طلب مستمر", "بيئة عمل منتظمة"], "cons": ["منافسة في السوق الخاص", "تعيين حكومي محدود", "تكلفة تجهيز العيادة"]},
+ {"id": "emt", "name": "الطوارئ الطبية والإسعاف", "cats": ["health"], "status": "demand", "est": true, "approx": true, "unis": [["العلوم والتكنولوجيا", 78.0], ["مؤتة", 74.0]], "desc": "الاستجابة السريعة للحالات الطارئة والإسعاف قبل المستشفى.", "cmp": "مجال صحي ميداني مطلوب في مراكز الإسعاف والدفاع المدني.", "pros": ["دور حيوي في إنقاذ الأرواح", "طلب في المؤسسات الصحية", "معدل قبول معتدل"], "cons": ["ضغط عمل وطوارئ", "مناوبات طويلة", "مخاطر مهنية"]},
+ {"id": "dtech", "name": "تقنيات طب الأسنان", "cats": ["health"], "status": "sat", "est": true, "approx": true, "unis": [["العلوم والتكنولوجيا", 78.0], ["الأردنية", 80.0]], "desc": "تصنيع التركيبات السنية والأجهزة التقويمية في المختبرات المساندة لعيادات الأسنان.", "cmp": "تخصص مساند يعمل في مختبرات الأسنان بمعدل أقل من طب الأسنان.", "pros": ["معدل أقل من طب الأسنان", "طلب من مختبرات الأسنان", "إمكانية فتح مختبر خاص"], "cons": ["عمل دقيق ومتكرر", "دخل متفاوت", "تعتمد الفرص على المهارة"]},
+ {"id": "geomat", "name": "هندسة المساحة والجيوماتكس", "cats": ["eng"], "status": "sat", "est": true, "approx": true, "unis": [["الحسين بن طلال", 80.0], ["الطفيلة التقنية", 76.0]], "desc": "المسح الأرضي والخرائط ونظم المعلومات الجغرافية والاستشعار عن بعد.", "cmp": "تخصص هندسي ميداني مرتبط بالإنشاءات والأراضي والتخطيط.", "pros": ["طلب في الإنشاءات والأراضي", "مجال تقني متجدد", "معدل أقل من الهندسة التقليدية"], "cons": ["عمل ميداني", "سوق محلي محدود", "يحتاج مهارات تقنية"]},
+ {"id": "envir", "name": "هندسة البيئة", "cats": ["eng"], "status": "sat", "est": true, "approx": true, "unis": [["العلوم والتكنولوجيا", 82.0], ["الحسين بن طلال", 78.0], ["مؤتة", 76.0]], "desc": "معالجة المياه والنفايات والتلوث البيئي وتقييم الأثر البيئي.", "cmp": "تخصص هندسي مرتبط بالاستدامة والمياه، وهي قضية محورية في الأردن.", "pros": ["ارتباط بقضايا المياه والاستدامة", "فرص في الوزارات والمنظمات", "معدل أقل من الهندسة الكهربائية"], "cons": ["فرص خاصة محدودة", "عمل ميداني", "تعيين حكومي مزدحم"]},
+ {"id": "mining", "name": "هندسة التعدين", "cats": ["eng"], "status": "sat", "est": true, "approx": true, "unis": [["الحسين بن طلال", 78.0], ["الطفيلة التقنية", 74.0]], "desc": "استخراج المعادن والخامات وتصميم المناجم وإدارة عمليات التعدين.", "cmp": "تخصص ثقيل مرتبط بالفوسفات والبوتاس والإسمنت في الأردن.", "pros": ["رواتب جيدة في الشركات الكبرى", "سوق مرتبط بالموارد الطبيعية", "معدل قبول معتدل"], "cons": ["عمل ميداني شاق", "شركات محدودة", "تأثر بالأسواق العالمية"]},
+ {"id": "matsci", "name": "هندسة المواد", "cats": ["eng"], "status": "sat", "est": true, "approx": true, "unis": [["العلوم والتكنولوجيا", 84.0], ["الأردنية", 82.0]], "desc": "دراسة خصائص المعادن والبوليمرات والمواد المركبة وتطوير مواد جديدة.", "cmp": "تخصص هندسي بحثي يخدم الصناعة والطاقة والطب.", "pros": ["مجال بحثي واسع", "فرص في الصناعة", "تطبيقات متعددة"], "cons": ["سوق محلي محدود", "يحتاج دراسات عليا غالبًا", "قليل من الجامعات تدرّسه"]},
+ {"id": "autoeng", "name": "هندسة السيارات", "cats": ["eng"], "status": "sat", "est": true, "approx": true, "unis": [["البلقاء التطبيقية", 78.0], ["الحسين بن طلال", 76.0]], "desc": "تصميم المركبات وأنظمتها وصيانتها والسيارات الكهربائية.", "cmp": "تخصص مرتبط بسوق السيارات والمركبات الكهربائية المتنامي.", "pros": ["نمو في السيارات الكهربائية", "فرص في الوكالات والورش", "معدل قبول معتدل"], "cons": ["منافسة مع الميكانيكا", "سوق محلي محدود", "يتطلب تدريبًا عمليًا"]},
+ {"id": "hrm", "name": "إدارة الموارد البشرية", "cats": ["biz"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 80.0], ["اليرموك", 76.0], ["الهاشمية", 74.0]], "desc": "استقطاب الموظفين وتدريبهم وتقييم أدائهم وإدارة الرواتب والعلاقات الوظيفية.", "cmp": "تخصص إداري مطلوب في كل المؤسسات تقريبًا.", "pros": ["حاجة في كل مؤسسة", "مهارات تواصل وقيادة", "مسار مهني واضح"], "cons": ["منافسة على الوظائف", "يحتاج خبرة", "الأتمتة تقلل بعض المهام"]},
+ {"id": "hotel", "name": "السياحة وإدارة الضيافة", "cats": ["biz"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 72.0], ["الحسين بن طلال", 68.0], ["اليرموك", 66.0]], "desc": "إدارة الفنادق والسياحة والفعاليات والخدمات السياحية.", "cmp": "تخصص يرتبط بقطاع السياحة المهم في الأردن.", "pros": ["قطاع اقتصادي مهم", "فرص في الخليج", "تدريب ميداني متنوع"], "cons": ["ساعات عمل طويلة", "دخل متفاوت", "حساس للأزمات الإقليمية"]},
+ {"id": "logis", "name": "اللوجستيات وسلاسل التوريد", "cats": ["biz"], "status": "demand", "est": true, "approx": true, "unis": [["الأردنية", 82.0], ["العقبة للتكنولوجيا", 72.0]], "desc": "إدارة الشحن والمخازن والتوريد والنقل للشركات والموانئ.", "cmp": "تخصص عملي مرتبط بميناء العقبة والتجارة الإقليمية.", "pros": ["طلب مع نمو التجارة الإلكترونية", "فرص في العقبة والخليج", "مجال عملي"], "cons": ["منافسة مع الإدارة العامة", "عمل ميداني أحيانًا", "يحتاج مهارات رقمية"]},
+ {"id": "entre", "name": "ريادة الأعمال", "cats": ["biz"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 78.0], ["اليرموك", 72.0]], "desc": "تأسيس المشاريع الناشئة وإدارتها ووضع خطط الأعمال والتمويل.", "cmp": "تخصص يناسب أصحاب الأفكار ويحتاج مهارات عملية وتجربة ميدانية.", "pros": ["مهارات إدارية متكاملة", "إمكانية بدء مشروع خاص", "مجال متنامٍ مع الحاضنات"], "cons": ["نجاح المشروع غير مضمون", "يحتاج رأس مال", "سوق وظائف محدود"]},
+ {"id": "ecom", "name": "التجارة الإلكترونية", "cats": ["biz", "tech"], "status": "demand", "est": true, "approx": true, "unis": [["الأردنية", 80.0], ["الهاشمية", 74.0]], "desc": "إدارة المتاجر الرقمية والتسويق الإلكتروني وأنظمة الدفع والتوصيل.", "cmp": "تخصص حديث يلبّي نمو التسوق الإلكتروني.", "pros": ["طلب متنامٍ", "فرص عمل حر", "يجمع الأعمال والتقنية"], "cons": ["منافسة عالمية", "يحتاج مواكبة تقنية", "خطط دراسية حديثة"]},
+ {"id": "qadaa", "name": "القضاء الشرعي", "cats": ["law"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 74.0], ["مؤتة", 70.0]], "desc": "إعداد القضاة والمحامين الشرعيين في قضايا الأحوال الشخصية والمواريث.", "cmp": "تخصص قانوني شرعي مرتبط بدائرة قاضي القضاة والمحاكم الشرعية.", "pros": ["مسار قضائي واضح", "مكانة مهنية", "معدل قبول معتدل"], "cons": ["مسارات محدودة", "اختبارات قبول وتعيين تنافسية", "يحتاج مؤهلات إضافية"]},
+ {"id": "crim", "name": "العدالة الجنائية والأمن", "cats": ["law"], "status": "stag", "est": true, "approx": true, "unis": [["مؤتة", 76.0], ["الأردنية", 78.0]], "desc": "دراسة الجريمة والتحقيق الجنائي والقانون الجنائي ومكافحة الجريمة.", "cmp": "تخصص مرتبط بالأجهزة الأمنية والمؤسسات القانونية.", "pros": ["ارتباط بالأجهزة الأمنية", "مهارات تحليل وتحقيق", "مجال متنوع"], "cons": ["فرص خاصة محدودة", "تعيين حكومي منافس", "طبيعة عمل صارمة"]},
+ {"id": "bioinf", "name": "المعلوماتية الحيوية", "cats": ["tech", "sci"], "status": "demand", "est": true, "approx": true, "unis": [["الأردنية", 85.0], ["العلوم والتكنولوجيا", 84.0]], "desc": "تحليل البيانات البيولوجية والجينية باستخدام البرمجة والذكاء الاصطناعي.", "cmp": "مجال هجين بين الأحياء والحاسوب ينمو مع الطب الدقيق.", "pros": ["مجال هجين نادر", "فرص بحثية", "طلب في الأدوية والجينات"], "cons": ["سوق محلي ضيق", "يحتاج برمجة وأحياء", "عدد الجامعات قليل"]},
+ {"id": "webdev", "name": "تطوير الويب والتطبيقات", "cats": ["tech"], "status": "demand", "est": true, "approx": true, "unis": [["الأردنية", 86.0], ["الهاشمية", 80.0], ["اليرموك", 78.0]], "desc": "بناء المواقع وتطبيقات الجوال وواجهات المستخدم وتجربة الاستخدام.", "cmp": "تخصص عملي يتيح العمل في الشركات الناشئة والعمل الحر.", "pros": ["سوق عمل حر واسع", "دخول سريع للسوق", "مشاريع تطبيقية"], "cons": ["تغير سريع في الأدوات", "منافسة عالمية", "يعتمد على محفظة الأعمال"]},
+ {"id": "robot", "name": "الروبوتات والأنظمة الذكية", "cats": ["tech", "eng"], "status": "demand", "est": true, "approx": true, "unis": [["العلوم والتكنولوجيا", 90.0], ["الأردنية", 91.0]], "desc": "تصميم الروبوتات وأنظمة التحكم والرؤية الحاسوبية والأتمتة الصناعية.", "cmp": "تخصص حديث يجمع الهندسة بالذكاء الاصطناعي، وفرصه تنمو مع الأتمتة.", "pros": ["مجال مستقبلي", "فرص في الصناعة", "يجمع تخصصات متعددة"], "cons": ["معدل قبول مرتفع", "سوق محلي ناشئ", "يحتاج رياضيات وبرمجة"]},
+ {"id": "german", "name": "اللغة الألمانية وآدابها", "cats": ["lang"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 74.0]], "desc": "تعلم الألمانية وآدابها وثقافتها والترجمة منها وإليها.", "cmp": "تخصص لغوي نادر يفتح باب الدراسة والعمل في ألمانيا والجامعة الألمانية الأردنية.", "pros": ["لغة مطلوبة للدراسة والهجرة", "تخصص نادر", "فرص في الشركات الألمانية"], "cons": ["جامعة واحدة تقريبًا", "سوق محلي محدود", "يتطلب جهدًا لغويًا"]},
+ {"id": "arch2", "name": "علم الآثار", "cats": ["lang", "edu"], "status": "stag", "est": true, "approx": true, "unis": [["اليرموك", 68.0], ["الأردنية", 70.0]], "desc": "التنقيب والتوثيق وصيانة المواقع الأثرية والتراث الثقافي.", "cmp": "تخصص ينفرد به الأردن بوجود مواقع مثل البتراء وجرش.", "pros": ["ارتباط بتراث الأردن", "فرص في السياحة والمتاحف", "معدل قبول منخفض"], "cons": ["وظائف محدودة", "دخل متواضع", "عمل ميداني"]},
+ {"id": "lib", "name": "علم المكتبات والمعلومات", "cats": ["lang", "tech"], "status": "stag", "est": true, "approx": true, "unis": [["الأردنية", 66.0], ["اليرموك", 64.0]], "desc": "تنظيم المعلومات والأرشفة وإدارة المكتبات الرقمية.", "cmp": "تخصص يتحول نحو إدارة المعلومات والمحتوى الرقمي.", "pros": ["معدل قبول منخفض", "تحول نحو الأرشفة الرقمية", "فرص في المؤسسات"], "cons": ["فرص محدودة", "تعيين حكومي راكد", "دخل متواضع"]},
+ {"id": "agri", "name": "الزراعة والإنتاج النباتي", "cats": ["sci"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 75.0], ["مؤتة", 70.0], ["العلوم والتكنولوجيا", 72.0]], "desc": "علوم المحاصيل والري والتربة وإنتاج الأغذية النباتية والزراعة الحديثة.", "cmp": "تخصص مرتبط بالأمن الغذائي والزراعة الذكية.", "pros": ["ارتباط بالأمن الغذائي", "فرص في الزراعة الحديثة", "معدل قبول معتدل"], "cons": ["عمل ميداني", "دخل متفاوت", "تعيين حكومي محدود"]},
+ {"id": "envsci", "name": "علوم البيئة والاستدامة", "cats": ["sci"], "status": "demand", "est": true, "approx": true, "unis": [["الأردنية", 74.0], ["مؤتة", 70.0]], "desc": "دراسة النظم البيئية وتغير المناخ وإدارة الموارد الطبيعية.", "cmp": "تخصص يتزايد الاهتمام به مع قضايا المناخ والمياه.", "pros": ["اهتمام عالمي بالاستدامة", "فرص في المنظمات", "معدل قبول معتدل"], "cons": ["وظائف محدودة محليًا", "يحتاج دراسات عليا", "عمل ميداني"]},
+ {"id": "edtech", "name": "تكنولوجيا التعليم", "cats": ["edu", "tech"], "status": "demand", "est": true, "approx": true, "unis": [["الأردنية", 76.0], ["اليرموك", 72.0]], "desc": "تصميم المحتوى التعليمي الرقمي ومنصات التعلم والتعليم عن بُعد.", "cmp": "تخصص تربوي تقني يتوسع مع التعليم الإلكتروني.", "pros": ["طلب على التعليم الرقمي", "يجمع التربية والتقنية", "فرص في الشركات التعليمية"], "cons": ["سوق وظائف محدود", "يحتاج مهارات تقنية", "تعيين حكومي محدود"]},
+ {"id": "engteach", "name": "معلم اللغة الإنجليزية", "cats": ["edu", "lang"], "status": "sat", "est": true, "approx": true, "unis": [["اليرموك", 80.0], ["الأردنية", 82.0], ["آل البيت", 76.0]], "desc": "إعداد معلمي الإنجليزية وأساليب التدريس والتقويم اللغوي.", "cmp": "تخصص تربوي لغوي مطلوب في المدارس الخاصة والمعاهد.", "pros": ["طلب في المدارس الخاصة", "مهارة لغوية مطلوبة", "فرص تدريس خاص"], "cons": ["زحام في التعيين الحكومي", "رواتب بداية متواضعة", "ضغط مهني"]},
+ {"id": "nuclear", "name": "الهندسة النووية", "cats": ["eng"], "status": "sat", "est": true, "approx": true, "unis": [["العلوم والتكنولوجيا", 90.0]], "desc": "تصميم المفاعلات والتطبيقات النووية السلمية والحماية الإشعاعية والطاقة النووية.", "cmp": "تخصص نادر مرتبط بهيئة الطاقة الذرية ومشاريع الطاقة، وسوقه المحلي صغير.", "pros": ["تخصص نادر ومتميز", "فرص في الطاقة والبحث", "مجال تقني متقدم"], "cons": ["سوق محلي ضيق", "جامعة واحدة تقريبًا تدرّسه", "معدل قبول مرتفع"]},
+ {"id": "electro", "name": "هندسة الإلكترونيات والأنظمة المدمجة", "cats": ["eng", "tech"], "status": "sat", "est": true, "approx": true, "unis": [["البلقاء التطبيقية", 78.0], ["الطفيلة التقنية", 74.0]], "desc": "تصميم الدوائر الإلكترونية والأنظمة المدمجة وأنظمة التحكم والأجهزة الذكية.", "cmp": "تخصص هندسي تطبيقي يخدم الصناعات الإلكترونية وإنترنت الأشياء.", "pros": ["طابع تطبيقي وعملي", "طلب في الصناعة والتقنية", "معدل قبول معتدل"], "cons": ["تنافس مع الهندسة الكهربائية", "سوق محلي محدود", "يتطلب مواكبة تقنية"]},
+ {"id": "islbank", "name": "الاقتصاد والمصارف الإسلامية", "cats": ["law", "biz"], "status": "sat", "est": true, "approx": true, "unis": [["اليرموك", 76.0], ["آل البيت", 72.0]], "desc": "دراسة الاقتصاد والتمويل وفق الأحكام الشرعية والمصارف والصيرفة الإسلامية.", "cmp": "تخصص يجمع الشريعة بالاقتصاد، وفرصه في البنوك الإسلامية.", "pros": ["طلب في البنوك الإسلامية", "يجمع الشريعة والمال", "معدل قبول معتدل"], "cons": ["عدد البنوك الإسلامية محدود", "تعيين حكومي محدود", "يحتاج شهادات مهنية"]},
+ {"id": "quran", "name": "القرآن الكريم وعلومه", "cats": ["law"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 70.0], ["اليرموك", 66.0]], "desc": "دراسة التفسير والقراءات وعلوم القرآن والتجويد وأحكامه.", "cmp": "تخصص شرعي يؤهل للتدريس وتحفيظ القرآن والعمل في الأوقاف.", "pros": ["فرص في الأوقاف والتحفيظ", "معدل قبول معتدل", "تخصص ذو طابع قيمي"], "cons": ["سوق عمل محدود", "رواتب متواضعة", "تعيين حكومي مزدحم"]},
+ {"id": "hadith", "name": "الحديث الشريف وعلومه", "cats": ["law"], "status": "stag", "est": true, "approx": true, "unis": [["الأردنية", 70.0], ["آل البيت", 66.0]], "desc": "دراسة علوم الحديث ورواته ومناهج نقده وشرحه.", "cmp": "تخصص شرعي متخصص يناسب البحث والتدريس الجامعي.", "pros": ["تخصص متخصص", "أساس للدراسات العليا", "معدل قبول معتدل"], "cons": ["وظائف قليلة", "تعيين حكومي راكد", "دخل متواضع"]},
+ {"id": "appphys", "name": "الفيزياء التطبيقية", "cats": ["sci"], "status": "sat", "est": true, "approx": true, "unis": [["الأردنية", 72.0], ["العلوم والتكنولوجيا", 70.0]], "desc": "تطبيق مبادئ الفيزياء في الإلكترونيات والطاقة والليزر والمواد.", "cmp": "تخصص علمي تطبيقي أقرب للصناعة من الفيزياء النظرية.", "pros": ["طابع تطبيقي", "فرص في الصناعة والبحث", "معدل قبول معتدل"], "cons": ["فرص محلية محدودة", "يحتاج دراسات عليا للتميز", "رياضيات مكثفة"]}
+];
+MAJORS.forEach(m=>{m.top=Math.max(...m.unis.map(u=>u[1]));m.low=Math.min(...m.unis.map(u=>u[1]));});
+const isHealth=m=>m.cats.includes('health');
+MAJORS.forEach(m=>{m.grp=isHealth(m)?'health':m.cats[0];});
+const GTOP={};MAJORS.forEach(m=>{GTOP[m.grp]=Math.max(GTOP[m.grp]||0,m.top);});
+const GORDER=Object.keys(GTOP).sort((x,y)=>(x==='health'?-1:y==='health'?1:GTOP[y]-GTOP[x]));
+const GICON={health:'🩺',eng:'🏗️',tech:'💻',biz:'📊',law:'⚖️',lang:'🗣️',sci:'🔬',edu:'📚'};
+MAJORS.sort((a,b)=>(GORDER.indexOf(a.grp)-GORDER.indexOf(b.grp))||(b.top-a.top));
+GORDER.forEach(g=>{const l=MAJORS.filter(m=>m.grp===g);l.forEach((m,i)=>{m.rank=i+1;m.gsize=l.length;});});
+const byId=Object.fromEntries(MAJORS.map(m=>[m.id,m]));
+const fmt=n=>(Math.round(n*100)/100).toString();
+
+/* ---------- التنقل ---------- */
+function go(id){
+  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===id));
+  document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.v===id));
+  document.getElementById('nav').classList.remove('open');
+  window.scrollTo({top:0,behavior:'smooth'});
+  try{history.replaceState(null,'','#'+id)}catch(e){}
+}
+
+/* ---------- القسم 1: التخصصات ---------- */
+let fCat='all',fSt='all';
+function buildChips(){
+  const cc=document.getElementById('catChips');
+  cc.innerHTML='<button class="chip on" data-k="all">الكل</button>'+Object.entries(CATS).map(([k,v])=>`<button class="chip" data-k="${k}">${v.n}</button>`).join('');
+  cc.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;fCat=b.dataset.k;[...cc.children].forEach(x=>x.classList.toggle('on',x===b));renderMajors();};
+  const sc=document.getElementById('stChips');
+  sc.innerHTML='<button class="chip on" data-k="all">الكل</button>'+Object.entries(STATUS).map(([k,v])=>`<button class="chip" data-k="${k}">${v}</button>`).join('');
+  sc.onclick=e=>{const b=e.target.closest('.chip');if(!b)return;fSt=b.dataset.k;[...sc.children].forEach(x=>x.classList.toggle('on',x===b));renderMajors();};
+}
+function majorCard(m){
+  const c=CATS[m.cats[0]].c;
+  return `<article class="mcard" style="--c:${c}">
+    <div class="mtop"><div class="rank">${m.rank}</div>
+      <div style="flex:1"><h3>${m.name}</h3><div class="mcat">${m.cats.map(k=>CATS[k].n).join(' • ')}</div></div>
+      <span class="pill s-${m.status}">${STATUS[m.status]}</span></div>
+    <div><div class="rate"><b>${fmt(m.top)}%</b><small>أعلى معدل قبول تنافسي 2026-2027</small></div>
+      <div class="bar" style="margin-top:8px"><i style="width:${Math.max(4,(m.top-60)/40*100)}%"></i></div></div>
+    <p class="mdesc">${m.desc}</p>
+    <div><div style="font-weight:800;font-family:Cairo;font-size:.88rem;margin-bottom:6px">الجامعات والمعدلات:</div>
+      <div class="unis">${m.unis.map(u=>`<span class="uni">${u[0]}<b>${fmt(u[1])}</b></span>`).join('')}</div></div>
+    ${m.id==='nurs'?'<div class="note">الطلب المرتفع للإناث؛ التمريض مصنّف مشبعًا للذكور في دراسة ديوان الخدمة المدنية.</div>':''}
+    ${m.est?'<div class="note">تصنيف تقديري<span class="est">غير مذكور صراحةً في دراسة 2023</span></div>':''}
+    ${m.approx?'<div class="note">معدلات تقريبية<span class="est">راجع admhec.gov.jo للرقم الرسمي</span></div>':''}
+  </article>`;
+}
+function renderMajors(){
+  const q=document.getElementById('q').value.trim();
+  const list=MAJORS.filter(m=>(fCat==='all'||m.cats.includes(fCat))&&(fSt==='all'||m.status===fSt)&&(!q||m.name.includes(q)||m.unis.some(u=>u[0].includes(q))));
+  const html=GORDER.map(g=>{
+    const l=list.filter(m=>m.grp===g);
+    if(!l.length) return '';
+    const C=CATS[g];
+    return `<section class="group" style="--gc:${C.c}"><div class="ghead"><div class="gi">${GICON[g]||'🎓'}</div><div><h3>${C.n}</h3><p>${l.length} تخصصًا — مرتبة من الأعلى قبولًا</p></div></div><div class="grid">${l.map(majorCard).join('')}</div></section>`;
+  }).join('');
+  document.getElementById('majorGrid').innerHTML=html||'<div class="empty">لا توجد نتائج مطابقة، جرّب تغيير الفلاتر.</div>';
+}
+
+/* ---------- القسم 2: المقارنة ---------- */
+function fillSelects(){
+  const opts=GORDER.map(g=>`<optgroup label="${CATS[g].n}">`+MAJORS.filter(m=>m.grp===g).map(m=>`<option value="${m.id}">${m.rank}. ${m.name} — ${fmt(m.top)}%</option>`).join('')+'</optgroup>').join('');
+  selA.innerHTML=opts;selB.innerHTML=opts;
+  selA.value='cs';selB.value='cyber';
+  const pre=[['med','dent','الطب × طب الأسنان'],['ceng','cyber','هندسة الحاسوب × الأمن السيبراني'],['pharm','nurs','الصيدلة × التمريض'],['law','acc','القانون × المحاسبة'],['civil','arch','المدنية × العمارة']];
+}
+function setCmp(a,b){selA.value=a;selB.value=b;renderCompare();}
+let lastRec=null;
+function swapCmp(){const t=selA.value;selA.value=selB.value;selB.value=t;renderCompare();}
+function cmpCol(m){
+  return `<div class="ccol"><div class="chead"><h3>${m.name}</h3>
+    <div class="meta"><span class="pill s-${m.status}">${STATUS[m.status]}</span><span class="r">أعلى معدل ${fmt(m.top)}%</span><span class="r">الترتيب ${m.rank} من ${m.gsize}<span class="rg"> في ${CATS[m.grp].n}</span></span></div></div>
+    <div class="cbody">
+      <div><h4>📝 نبذة للمقارنة</h4><p style="font-size:.95rem">${m.cmp}</p></div>
+      <div><h4>👍 الإيجابيات</h4><ul class="pros">${m.pros.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+      <div><h4>👎 السلبيات</h4><ul class="cons">${m.cons.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+      <div><h4>🏛️ الجامعات التي تدرّسه (حسب أعلى معدل)</h4><div class="unis">${m.unis.map(u=>`<span class="uni">${u[0]}<b>${fmt(u[1])}</b></span>`).join('')}</div></div>
+    </div></div>`;
+}
+function renderCompare(){
+  const a=byId[selA.value],b=byId[selB.value];
+  cmpCols.innerHTML=cmpCol(a)+cmpCol(b);
+  let t;
+  if(a.id===b.id){t='اخترت التخصص نفسه مرتين؛ اختر تخصصين مختلفين للمقارنة.';}
+  else{
+    const hi=a.top>=b.top?a:b, lo=hi===a?b:a;
+    const diff=fmt(Math.abs(a.top-b.top));
+    t=`يتطلب «${hi.name}» أعلى معدل قبول بفارق ${diff} نقطة عن «${lo.name}». `;
+    if(a.status!==b.status) t+=`من ناحية الطلب: «${a.name}» ${STATUS[a.status]} بينما «${b.name}» ${STATUS[b.status]}. `;
+    else t+=`كلاهما مصنّف ${STATUS[a.status]} من حيث الطلب. `;
+    t+='اختر ما يتوافق مع ميولك أولًا، ثم انظر إلى معدلك وفرص العمل.';
+  }
+  verdict.innerHTML=`<h4>🧾 الخلاصة</h4><p>${t}</p><div class="links"><a href="#" onclick="go('mentor');return false">استشر المرشد مساري</a></div>`;
+}
+
+/* ---------- القسم 3: المرشد ---------- */
+const INTERESTS=[
+  {k:'health',t:'🩺 الصحة والطب',cats:['health']},
+  {k:'eng',t:'🏗️ الهندسة والتصميم',cats:['eng']},
+  {k:'tech',t:'💻 البرمجة والتقنية',cats:['tech','eng']},
+  {k:'biz',t:'📊 الأعمال والأرقام',cats:['biz']},
+  {k:'law',t:'⚖️ القانون والعدالة',cats:['law']},
+  {k:'lang',t:'🗣️ اللغات والثقافة',cats:['lang']},
+  {k:'sci',t:'🔬 العلوم والبحث',cats:['sci']},
+  {k:'edu',t:'📚 التربية والمجتمع',cats:['edu']}
+];
+const UNIS=['الأردنية','العلوم والتكنولوجيا','اليرموك','مؤتة','الهاشمية','آل البيت','البلقاء التطبيقية'];
+let P={interests:[],gpa:null,uni:null,step:0};
+
+function addMsg(text,who){const d=document.createElement('div');d.className='m '+who;d.textContent=text;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;return d;}
+function addQuick(items,multi,onDone){
+  const w=document.createElement('div');w.className='quick';
+  const sel=new Set();
+  items.forEach(it=>{
+    const b=document.createElement('button');b.className='chip';b.textContent=it.t;
+    b.onclick=()=>{
+      if(multi){ if(sel.has(it)){sel.delete(it);b.classList.remove('on');}else{sel.add(it);b.classList.add('on');} }
+      else{ w.remove(); addMsg(it.t,'me'); it.fn?it.fn():onDone&&onDone(it); }
+    };w.appendChild(b);
+  });
+  if(multi){const ok=document.createElement('button');ok.className='btn btn-brand';ok.textContent='تأكيد ✓';ok.style.padding='6px 18px';
+    ok.onclick=()=>{if(!sel.size){return;}w.remove();addMsg([...sel].map(s=>s.t).join('، '),'me');onDone([...sel]);};w.appendChild(ok);}
+  msgs.appendChild(w);msgs.scrollTop=msgs.scrollHeight;
+}
+function renderProfile(){}
+function startChat(){
+  msgs.innerHTML='';lastMajor=null;P={interests:[],gpa:null,uni:null,step:1};renderProfile();
+  addMsg('أهلًا بك في منصة مساري الذكية! أنا المرشد مساري 🧭 وسأساعدك في اختيار تخصصك بعد التوجيهي.','bot');
+  setTimeout(askInterests,350);
+}
+function resetChat(){startChat();}
+function askInterests(){
+  P.step=1;
+  addMsg('أولًا: ما الذي تميل إليه؟ اختر ميلًا واحدًا أو أكثر ثم اضغط «تأكيد».','bot');
+  addQuick(INTERESTS,true,sel=>{P.interests=sel;renderProfile();askGpa();});
+}
+function askGpa(){
+  P.step=2;
+  addMsg('رائع! ما معدلك في الثانوية العامة؟ اكتبه كرقم من 0 إلى 100 (مثال: 91.5). إن لم تعرفه بعد فاحسبه من «حاسبة المعدل».','bot');
+  addQuick([{t:'🧮 افتح حاسبة المعدل',fn:()=>go('calc')},{t:'تخطَّ هذه الخطوة',fn:()=>{P.gpa=null;renderProfile();askUni();}}],false);
+}
+function askUni(){
+  P.step=3;
+  addMsg('ما الجامعة الأردنية التي ترغب في الالتحاق بها؟','bot');
+  const items=UNIS.map(u=>({t:u})).concat([{t:'أي جامعة'}]);
+  addQuick(items,false,it=>{P.uni=it.t==='أي جامعة'?null:it.t;renderProfile();recommend();});
+}
+function recommend(){
+  P.step=4;
+  const catSet=new Set(P.interests.flatMap(i=>i.cats));
+  let rows=MAJORS.map(m=>{
+    const unis=P.uni?m.unis.filter(u=>u[0]===P.uni):m.unis;
+    if(!unis.length) return null;
+    const need=Math.min(...unis.map(u=>u[1]));
+    const interest=catSet.size?m.cats.some(c=>catSet.has(c)):true;
+    let fit=null;
+    if(P.gpa!==null){ fit=P.gpa>=need?'ok':(P.gpa>=need-2?'near':'far'); }
+    return {m,need,interest,fit,unis};
+  }).filter(Boolean);
+  let pool=rows.filter(r=>r.interest);
+  if(P.gpa!==null){
+    const okRows=pool.filter(r=>r.fit==='ok'||r.fit==='near');
+    if(okRows.length) pool=okRows;
+  }
+  const order={ok:0,near:1,far:2,null:0};
+  const sd={demand:0,sat:1,stag:2};
+  pool.sort((a,b)=>(order[a.fit]-order[b.fit])||(sd[a.m.status]-sd[b.m.status])||(b.m.top-a.m.top));
+  pool=pool.slice(0,4);
+  lastRec=pool.length>=2?[pool[0].m.id,pool[1].m.id]:null;
+  if(!pool.length){
+    addMsg(P.uni?`لا توجد لديّ بيانات كافية لميولك في جامعة ${P.uni}. جرّب «أي جامعة» أو غيّر ميولك.`:'لم أجد تخصصات مطابقة. جرّب تغيير ميولك.','bot');
+  } else {
+    addMsg(`بناءً على ${P.interests.length?'ميولك':'بياناتك'}${P.gpa!==null?` ومعدلك (${P.gpa}%)`:''}${P.uni?` وجامعة ${P.uni}`:''}، هذه أفضل ترشيحاتي:`,'bot');
+    pool.forEach(r=>{
+      const d=document.createElement('div');d.className='rec';
+      const fitTxt=r.fit==='ok'?'✅ معدلك يغطي المعدل التنافسي المعلن':r.fit==='near'?'⚠️ قريب من المعدل التنافسي (أقل بنقطتين أو أقل)':r.fit==='far'?'⛔ معدلك أقل من المعدل التنافسي المعلن':'أدخل معدلك لأقيّم فرصتك';
+      d.innerHTML=`<div class="rh"><b></b><span class="pill s-${r.m.status}">${STATUS[r.m.status]}</span></div>
+        <div class="why"></div>`;
+      d.querySelector('b').textContent=r.m.name;
+      d.querySelector('.why').textContent=`أدنى معدل تنافسي ${P.uni?'في '+P.uni:'بين الجامعات المدرجة'}: ${fmt(r.need)}% — ${fitTxt}`;
+      msgs.appendChild(d);
+    });
+    if(pool.length>=2){
+      addMsg('تريد أن أقارن لك بين أول ترشيحين؟','bot');
+    }
+  }
+  const acts=[];
+  if(pool.length>=2) acts.push({t:'⚖️ قارن بين أول ترشيحين',fn:()=>{setCmp(pool[0].m.id,pool[1].m.id);go('compare');}});
+  acts.push({t:'🎓 استعرض كل التخصصات',fn:()=>go('majors')});
+  acts.push({t:'🧮 حاسبة المعدل',fn:()=>go('calc')});
+  acts.push({t:'↺ ابدأ من جديد',fn:startChat});
+  addQuick(acts,false);
+  msgs.scrollTop=msgs.scrollHeight;
+}
+function parseGpa(t){
+  const m=t.replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace('٫','.').match(/(\d{2,3}(?:\.\d+)?)/);
+  if(!m) return null; const v=parseFloat(m[1]); return (v>=0&&v<=100)?v:null;
+}
+let lastMajor=null;
+const nrm=t=>t.replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ى/g,'ي').replace(/ة/g,'ه').replace(/[٠-٩]/g,d=>'٠١٢٣٤٥٦٧٨٩'.indexOf(d)).replace(/[؟?!،,.:;()«»"'\-–—\/]/g,' ').toLowerCase();
+const stripP=w=>{if(w.startsWith('لل')&&w.length>4)return w.slice(2);if(/^(وال|بال|كال|فال)/.test(w)&&w.length>5)return w.slice(3);if(w.startsWith('ال')&&w.length>3)return w.slice(2);if(w.startsWith('و')&&w.length>3)return w.slice(1);return w;};
+const toks=t=>nrm(t).split(/\s+/).filter(Boolean).map(stripP);
+const GENW=new Set(['هندسه','علم','علوم','تكنولوجيا','ادابها','اداب','دكتور','بكالوريوس','و','في','تطبيقي','تطبيقيه','اساسيه']);
+const NM=MAJORS.map(m=>{const all=toks(m.name);return {m,key:all.filter(w=>!GENW.has(w)&&w.length>=2),gen:all.filter(w=>GENW.has(w))};});
+function findMajors(t){
+  const tk=new Set(toks(t));const out=[];
+  NM.forEach(o=>{if(!o.key.length)return;const hit=o.key.filter(w=>tk.has(w));if(!hit.length)return;
+    out.push({m:o.m,hit,gen:o.gen,sc:hit.length/o.key.length+0.2*o.gen.filter(w=>tk.has(w)).length-0.05*o.gen.filter(w=>!tk.has(w)).length});});
+  out.sort((a,b)=>b.sc-a.sc||b.m.top-a.m.top);return out;
+}
+const CATW=[['health',['طبي','طبيه','صحي','صحيه','صحه','طب','تمريض']],['eng',['هندسي','هندسيه','هندسه']],['tech',['حاسوب','برمجه','تقني','تقنيه','تكنولوجيا','حاسب','سيبراني']],['biz',['اعمال','محاسبه','تسويق','اداره','ماليه','اقتصاد']],['law',['قانون','قانونيه','حقوق','شريعه','شرعيه','شرعي']],['lang',['لغات','لغه','ادبيه','ادب']],['sci',['علميه','اساسيه','فيزياء','كيمياء']],['edu',['تربيه','تربويه','اجتماعيه','اجتماع','تعليم']]];
+function catOf(t){const tk=new Set(toks(t));const r=CATW.find(([c,ws])=>ws.some(w=>tk.has(w)));return r?r[0]:null;}
+const minNeed=m=>Math.min(...m.unis.map(u=>u[1]));
+const note=m=>m.approx?'\n(معدلات تقريبية — راجع admhec.gov.jo)':'';
+const rateIn=(m,u)=>u?m.unis.find(x=>x[0]===u)[1]:m.top;
+const sortTop=(l,u)=>l.slice().sort((a,b)=>rateIn(b,u)-rateIn(a,u));
+const lineM=(m,x)=>`• ${m.name}: ${fmt(x??m.top)}%${STATUS[m.status]?' — '+STATUS[m.status]:''}`;
+const UNIL=[...new Set(MAJORS.flatMap(m=>m.unis.map(u=>u[0])))];
+function uniOf(t){const n=nrm(t);return UNIL.find(u=>{const k=nrm(u).replace(/^ال/,'').trim();return k.length>2&&n.includes(k);})||null;}
+const CATN={health:'الطب والصحة',eng:'الهندسة',tech:'التقنية والحاسوب',biz:'الأعمال والمحاسبة',law:'القانون والحقوق',lang:'اللغات والآداب',sci:'العلوم الأساسية',edu:'التربية والعلوم الاجتماعية'};
+const FIELD_OF={health:['الحقل الصحي','الحقل الصحي'],eng:['حقل العلوم والتكنولوجيا والهندسة','الحقل الهندسي'],tech:['حقل العلوم والتكنولوجيا والهندسة','حقل العلوم والتكنولوجيا'],sci:['حقل العلوم والتكنولوجيا والهندسة (أو الصحي لبعض تخصصات الأحياء)','حقل العلوم والتكنولوجيا'],biz:['حقل الأعمال','حقل الأعمال'],law:['حقل العلوم الإنسانية والاجتماعية','حقل القانون والعلوم الشرعية'],lang:['حقل العلوم الإنسانية والاجتماعية','حقل اللغات والعلوم الاجتماعية'],edu:['حقل العلوم الإنسانية والاجتماعية','حقل اللغات والعلوم الاجتماعية']};
+function majorInfo(m){
+  const ur=m.unis.slice().sort((a,b)=>b[1]-a[1]).map(u=>`• ${u[0]}: ${fmt(u[1])}%`).join('\n');
+  return `${m.name} — ${CATS[m.grp].n}\nسوق العمل: ${STATUS[m.status]}\nأعلى معدل تنافسي: ${fmt(m.top)}%\nالجامعات:\n${ur}${note(m)}`;
+}
+function fieldSubjects(gen,key){
+  const f=FIELDS[gen][key];if(!f)return '';
+  const fx=f.s.filter(x=>x.fixed).map(x=>x.fixed);
+  const ch=f.s.filter(x=>!x.fixed).map(x=>`${x.label}: ${x.opts.filter(o=>!fx.includes(o)).join('، ')}`);
+  return `${f.n}\nالإجباري: ${fx.join('، ')||'—'}\n${ch.join('\n')}`;
+}
+function say(t,chips){addMsg(t,'bot');if(chips)addQuick(chips,false);msgs.scrollTop=msgs.scrollHeight;return true;}
+function sayMajor(m){
+  lastMajor=m;
+  return say(majorInfo(m),[{t:'⚖️ قارنه بتخصص آخر',fn:()=>{selA.value=m.id;renderCompare();go('compare');}},{t:'👍 الإيجابيات والسلبيات',fn:()=>say(`${m.name}\nالإيجابيات:\n${m.pros.map(x=>'• '+x).join('\n')}\nالسلبيات:\n${m.cons.map(x=>'• '+x).join('\n')}`)}]);
+}
+const EXAMPLES=[
+  'ما أعلى التخصصات قبولًا؟','التخصصات المطلوبة في سوق العمل','كيف يُحسب معدل التوجيهي؟','ما هي حقول التوجيهي؟','ما معدل قبول الطب البشري؟','أي حقل أختار لدراسة الهندسة؟','ماذا أدرس بمعدل 85؟'
+];
+function answer(t){
+  const n=nrm(t), tk=new Set(toks(t));
+  const has=r=>r.test(n);
+  const gpa=parseGpa(t);
+  // --- greetings / help / thanks
+  if(has(/^\s*(مرحبا|اهلا|هلا|السلام|صباح|مساء|هاي)/)&&n.split(/\s+/).length<=4)return say('أهلًا بك! اسألني عن أي تخصص (معدله، جامعاته، إيجابياته وسلبياته، سوق العمل)، أو عن نظام التوجيهي وحقوله، أو اكتب معدلك لأقترح عليك تخصصات.',EXAMPLES.slice(0,4).map(q=>({t:q,fn:()=>answer(q)})));
+  if(has(/شكرا|يعطيك العافيه|مشكور|ممتاز/)&&n.split(/\s+/).length<=5)return say('على الرحب والسعة! إن احتجت شيئًا آخر فأنا هنا 🧭');
+  if(has(/ماذا تستطيع|ماذا تفعل|كيف استخدم|مساعده|وش تقدر|ماذا يمكنك|بماذا تساعد|اسئله/))return say('أستطيع الإجابة عن:\n• معدل قبول أي تخصص وجامعاته\n• إيجابيات وسلبيات التخصص وحالة سوق العمل\n• أعلى وأقل التخصصات قبولًا، والتخصصات المطلوبة أو المشبعة\n• تخصصات كل مجال وكل جامعة\n• ماذا تدرس بمعدلك، وهل معدلك يكفي لتخصص معين\n• المقارنة بين تخصصين\n• نظام التوجيهي: الحقول والمباحث وحساب المعدل',EXAMPLES.map(q=>({t:q,fn:()=>answer(q)})));
+  // --- admission site
+  if(has(/موقع القبول|وحده تنسيق|القبول الموحد|رابط التسجيل|كيف اقدم|التقديم/)&&!has(/معدل/))return say('التقديم والمعلومات الرسمية عبر موقع وحدة تنسيق القبول الموحد: admhec.gov.jo. تأكد دائمًا من الأرقام والمواعيد من الموقع الرسمي.');
+  // --- tawjihi system
+  if(has(/اي حقل|حقل مناسب|حقل اختار|حقل ادرس|احتاج حقل|اي فرع/)){
+    const f=findMajors(t)[0];const c=f&&f.sc>=.5?f.m.grp:catOf(t);
+    if(c&&FIELD_OF[c]){const nm=f&&f.sc>=.5?f.m.name:'مجال '+CATN[c];return say(`لدراسة ${nm}:\n• نظام الأربعة حقول (جيل 2009 فما بعد): ${FIELD_OF[c][0]}\n• نظام الستة حقول (جيل 2008): ${FIELD_OF[c][1]}\nتأكد من شروط القبول الخاصة بالتخصص في الجامعة قبل اختيار الحقل.`);}
+  }
+  if(has(/مباحث|مواد/)&&has(/حقل|الصحي|الهندسي|الاعمال|الانسانيه|الاجتماعيه|القانون|اللغات|التكنولوجيا/)&&!has(/ادرس|تخصص/)){
+    const lines=[];
+    if(has(/صحي/)){lines.push('— الأربعة حقول —',fieldSubjects(2009,'health'),'— الستة حقول —',fieldSubjects(2008,'health'));}
+    else if(has(/هندس/)){lines.push('— الستة حقول —',fieldSubjects(2008,'eng'),'— الأربعة حقول —',fieldSubjects(2009,'ste'));}
+    else if(has(/تكنولوج|علوم/)){lines.push('— الأربعة حقول —',fieldSubjects(2009,'ste'),'— الستة حقول —',fieldSubjects(2008,'ste'));}
+    else if(has(/اعمال/)){lines.push('— الأربعة حقول —',fieldSubjects(2009,'biz'),'— الستة حقول —',fieldSubjects(2008,'biz'));}
+    else if(has(/انسانيه|اجتماعيه/)){lines.push('— الأربعة حقول —',fieldSubjects(2009,'hum'));}
+    else if(has(/لغات/)){lines.push('— الستة حقول —',fieldSubjects(2008,'lang'));}
+    else if(has(/قانون|شرع/)){lines.push('— الستة حقول —',fieldSubjects(2008,'law'));}
+    if(lines.length)return say(lines.join('\n'));
+  }
+  if(has(/حقول|الحقول/)&&!has(/ادرس/))return say('نظام جيل 2008 (ستة حقول): الصحي، الهندسي، العلوم والتكنولوجيا، اللغات والعلوم الاجتماعية، القانون والعلوم الشرعية، الأعمال.\nنظام جيل 2009 فما بعد (أربعة حقول): الصحي، العلوم والتكنولوجيا والهندسة، الأعمال، العلوم الإنسانية والاجتماعية.\nاسألني عن مباحث أي حقل، مثل: «ما مباحث الحقل الصحي؟».');
+  if(has(/علامه النجاح|درجه النجاح|رسوب|الرسوب|ينجح|النجاح في/))return say('علامة النجاح في كل مبحث 40% (40 من 100). يمكنك تجربة علاماتك في «حاسبة المعدل»؛ وتعليمات الإعادة والتحسين تُراجع من وزارة التربية والتعليم.');
+  if(has(/الحادي عشر|حادي عشر|الصف 11|صف 11|الاول ثانوي/))return say('الصف الحادي عشر يمثل 30% من المعدل (300 من 1000):\n• اللغة العربية: 100\n• اللغة الإنجليزية: 100 (الرياضيات بدلًا منها لجيل 2010 فما بعد)\n• التربية الإسلامية: 60\n• تاريخ الأردن: 40');
+  if(has(/الثاني عشر|ثاني عشر|الصف 12|صف 12|التوجيهي نفسه/)&&!has(/حقل/))return say('الصف الثاني عشر يمثل 70% من المعدل (700 من 1000): أربعة مباحث بحسب الحقل، كل مبحث من 175. المباحث الإجبارية والاختيارية تختلف من حقل لآخر، اسألني مثلًا: «ما مباحث الحقل الصحي؟».');
+  if(has(/كيف يحسب|كيف احسب|طريقه حساب|حساب المعدل|نسبه الصف|نسبه كل صف|احتساب المعدل|يُحسب|يحسب/)&&has(/معدل|توجيهي|ثانويه/))return say('معدل الثانوية العامة (النظام الجديد) من 1000:\n• الصف الحادي عشر: 300 (العربية 100، الإنجليزية أو الرياضيات 100، الإسلامية 60، تاريخ الأردن 40)\n• الصف الثاني عشر: 700 (أربعة مباحث × 175)\nالمعدل النهائي = المجموع ÷ 10.',[{t:'🧮 افتح حاسبة المعدل',fn:()=>go('calc')}]);
+  // --- counts, unis list, salaries, market
+  if(has(/كم تخصص|عدد التخصصات|كم عدد/)&&!has(/جامعه/))return say(`يضم الدليل ${MAJORS.length} تخصصًا موزعة على ${GORDER.length} مجالات:\n${GORDER.map(g=>`• ${CATS[g].n}: ${MAJORS.filter(m=>m.grp===g).length}`).join('\n')}`);
+  if(has(/ما الجامعات|كم جامعه|الجامعات المتاحه|الجامعات المدرجه|اسماء الجامعات/))return say(`الجامعات المدرجة في الدليل (${UNIL.length}):\n${UNIL.map(u=>'• '+u).join('\n')}`);
+  if(has(/راتب|رواتب|مرتب|دخل/)&&!findMajors(t).length)return say('لا أملك بيانات رواتب موثوقة. أستطيع إخبارك بحالة سوق العمل لكل تخصص (مطلوب / مشبع / راكد) وبإيجابياته وسلبياته.');
+  // --- major-specific
+  const fm=findMajors(t);const best=fm[0];
+  const hit=best&&best.sc>=.5?fm.filter(x=>Math.abs(x.sc-best.sc)<.001):[];
+  const wantCmp=has(/الفرق|قارن|مقارنه|ايهما|افضل من|ام /)&&hit.length;
+  if(wantCmp){
+    const A=best;const B=fm.find(x=>x.m!==A.m&&!x.hit.some(h=>A.hit.includes(h)))||fm.find(x=>x.m!==A.m&&x.sc>=.5&&x.gen.some(w=>tk.has(w)));
+    if(B){setCmp(A.m.id,B.m.id);say(`${lineM(A.m)}\n${lineM(B.m)}\nفتحت لك المقارنة التفصيلية بين التخصصين.`);setTimeout(()=>go('compare'),600);return true;}
+  }
+  const follow=has(/ايجابي|مزايا|فوائد|سلبي|عيوب|مساوي|جامعاته|اين ادرس|اين تدرس|سوق|وظائف|فرص|تفاصيل|معدله|قبوله|وماذا عن|وبالنسبه/)||(gpa!==null&&has(/يكفي|اقبل|يقبلني|فرصه/));
+  const subj=hit.length?hit:(lastMajor&&follow&&!uniOf(t)&&!has(/ماذا ادرس|اي تخصص|يناسب|اعلي|اعلا|اعلى|اقل|اسهل|اصعب|مطلوبه|مشبعه|راكده/)?[{m:lastMajor}]:[]);
+  if(subj.length){
+    if(subj.length>1&&!lastMajor||subj.length>1&&hit.length>1){
+      const opts=subj.slice(0,4).map(x=>({t:x.m.name,fn:()=>{sayMajor(x.m);}}));
+      return say('أي تخصص تقصد؟',opts);
+    }
+    const m=subj[0].m;
+    if(gpa!==null&&has(/اقبل|يكفي|ينفع|اقدر|استطيع|فرصه|معدلي|بمعدل|يقبلني|هل/)){
+      const ok=m.unis.filter(u=>gpa>=u[1]).map(u=>`• ${u[0]} (${fmt(u[1])}%)`);
+      lastMajor=m;
+      if(ok.length)return say(`معدلك ${gpa}% يغطي المعدل التنافسي المعلن لتخصص ${m.name} في:\n${ok.join('\n')}\nتذكّر أن المعدلات تتغير كل عام ولا تضمن القبول.${note(m)}`);
+      return say(`معدلك ${gpa}% أقل من أدنى معدل تنافسي معلن لتخصص ${m.name} (${fmt(minNeed(m))}%). يمكنك أن تطلب مني بدائل: «ماذا أدرس بمعدل ${gpa}؟»${note(m)}`);
+    }
+    if(has(/ايجابي|مزايا|فوائد|ميزات/)&&!has(/سلبي|عيوب/)){lastMajor=m;return say(`إيجابيات ${m.name}:\n${m.pros.map(x=>'• '+x).join('\n')}`);}
+    if(has(/سلبي|عيوب|مساوي|صعوب|مشاكل/)&&!has(/ايجابي/)){lastMajor=m;return say(`سلبيات ${m.name}:\n${m.cons.map(x=>'• '+x).join('\n')}`);}
+    if(has(/ايجابي/)&&has(/سلبي/)){lastMajor=m;return say(`${m.name}\nالإيجابيات:\n${m.pros.map(x=>'• '+x).join('\n')}\nالسلبيات:\n${m.cons.map(x=>'• '+x).join('\n')}`);}
+    if(has(/جامعات|جامعه|اين ادرس|اين تدرس|تدرس|متاح/)){lastMajor=m;return say(`الجامعات التي تدرّس ${m.name} (بحسب أعلى معدل):\n${m.unis.slice().sort((a,b)=>b[1]-a[1]).map(u=>`• ${u[0]}: ${fmt(u[1])}%`).join('\n')}${note(m)}`);}
+    if(has(/سوق|وظائف|وظيفه|فرص|مطلوب|مشبع|راكد|توظيف/)){lastMajor=m;return say(`حالة سوق العمل لتخصص ${m.name}: ${STATUS[m.status]}.\n${m.cmp}${m.est?'\n(تصنيف تقديري وليس رسميًا)':''}`);}
+    if(has(/معدل|قبول|كم|ما هي نسبه/)){lastMajor=m;return say(`معدل القبول التنافسي لتخصص ${m.name}:\n${m.unis.slice().sort((a,b)=>b[1]-a[1]).map(u=>`• ${u[0]}: ${fmt(u[1])}%`).join('\n')}${note(m)}`);}
+    if(has(/ما هو|ما هي|ماهو|ماهي|عن|تعريف|شرح|اخبرني|حدثني|معلومات|ما هي طبيعه|ماذا يدرس|ماذا تدرس/)||fm.length){lastMajor=m;return say(`${m.desc}\n\n${majorInfo(m)}`,[{t:'⚖️ قارنه بتخصص آخر',fn:()=>{selA.value=m.id;renderCompare();go('compare');}},{t:'👍 الإيجابيات والسلبيات',fn:()=>say(`${m.name}\nالإيجابيات:\n${m.pros.map(x=>'• '+x).join('\n')}\nالسلبيات:\n${m.cons.map(x=>'• '+x).join('\n')}`)}]);}
+  }
+  // --- lists: extremes, status, category, university, gpa
+  const c=catOf(t), uni=uniOf(t);
+  const pool=c?MAJORS.filter(m=>m.grp===c):MAJORS;
+  const poolU=uni?pool.filter(m=>m.unis.some(u=>u[0]===uni)):pool;
+  if(has(/ماذا ادرس|ماذا اختار|اي تخصص|تخصصات مناسبه|تخصص مناسب|اقبل|اقدر ادرس|يناسب معدلي|بمعدل|معدلي/)&&gpa!==null){
+    const rows=poolU.map(m=>({m,need:uni?m.unis.find(u=>u[0]===uni)[1]:minNeed(m)})).filter(r=>gpa>=r.need);
+    const sd={demand:0,sat:1,stag:2};rows.sort((a,b)=>sd[a.m.status]-sd[b.m.status]||b.need-a.need);
+    if(!rows.length)return say(`لم أجد تخصصات مدرجة${uni?' في '+uni:''} يغطيها معدل ${gpa}% بحسب المعدلات المعلنة. جرّب «أي جامعة» أو معدلًا آخر.`);
+    return say(`تخصصات${c?' مجال '+CATN[c]:''}${uni?' في '+uni:''} يغطيها معدل ${gpa}% (الأكثر طلبًا أولًا):\n${rows.slice(0,8).map(r=>`• ${r.m.name}: من ${fmt(r.need)}% — ${STATUS[r.m.status]}`).join('\n')}${rows.length>8?`\n… و${rows.length-8} تخصصًا آخر في «التخصصات الجامعية».`:''}\nبعض المعدلات تقريبية وتتغير كل عام.`);
+  }
+  if(has(/اعلي|اعلا|اعلى|اصعب|الاكثر قبولا|الاعلى قبولا/)&&has(/تخصص|معدل|قبول|تخصصات/)){
+    const l=sortTop(poolU,uni).slice(0,6);
+    return say(`أعلى التخصصات${c?' في مجال '+CATN[c]:''}${uni?' بجامعة '+uni:''} من حيث المعدل التنافسي:\n${l.map(m=>lineM(m,uni?m.unis.find(u=>u[0]===uni)[1]:m.top)).join('\n')}`);
+  }
+  if(has(/اقل|ادني|ادنى|اسهل|الاسهل|الاقل/)&&has(/تخصص|معدل|قبول|تخصصات/)){
+    const l=poolU.slice().sort((a,b)=>rateIn(a,uni)-rateIn(b,uni)).slice(0,6);
+    return say(`أقل التخصصات${c?' في مجال '+CATN[c]:''}${uni?' بجامعة '+uni:''} من حيث المعدل التنافسي${uni?'':' (أعلى معدل في كل تخصص)'}:\n${l.map(m=>lineM(m,rateIn(m,uni))).join('\n')}`);
+  }
+  const st=has(/مطلوب|مطلوبه/)?'demand':has(/مشبع|مشبعه|اشباع/)?'sat':has(/راكد|راكده|ركود|بطاله/)?'stag':null;
+  if(st&&has(/تخصص|تخصصات|سوق|وظائف|فرص|مجال/)){
+    const l=sortTop(poolU.filter(m=>m.status===st),uni).slice(0,8);
+    const lbl={demand:'المطلوبة في سوق العمل',sat:'المشبعة',stag:'الراكدة'}[st];
+    return say(`التخصصات ${lbl}${c?' في مجال '+CATN[c]:''}${uni?' بجامعة '+uni:''}:\n${l.map(m=>lineM(m,rateIn(m,uni))).join('\n')}\nالتصنيف مبني على دراسة ديوان الخدمة المدنية 2023، وبعض التخصصات تصنيفها تقديري.`);
+  }
+  if(has(/سوق العمل|حال?ه السوق|وضع السوق/))return say(`ثلاث حالات لسوق العمل في الدليل:\n• مطلوب: ${MAJORS.filter(m=>m.status==='demand').length} تخصصًا\n• مشبع: ${MAJORS.filter(m=>m.status==='sat').length}\n• راكد: ${MAJORS.filter(m=>m.status==='stag').length}\nاسألني مثلًا: «ما التخصصات المطلوبة في المجال التقني؟».`);
+  if((c||uni)&&has(/تخصص|تخصصات|مجال|ماذا يوجد|اعرض|اذكر|ما هي|قائمه/)){
+    const l=sortTop(poolU,uni).slice(0,10);
+    return say(`${c?'تخصصات مجال '+CATN[c]:'التخصصات'}${uni?' في '+uni:''} (${poolU.length}) — الأعلى معدلًا أولًا:\n${l.map(m=>lineM(m,rateIn(m,uni))).join('\n')}${poolU.length>10?`\n… و${poolU.length-10} تخصصًا آخر في «التخصصات الجامعية».`:''}`);
+  }
+  if(has(/افضل تخصص|انسب تخصص|لا اعرف ماذا ادرس|محتار|ساعدني|ارشدني/)){say('بكل سرور! أجب عن أسئلة قصيرة لأقترح عليك تخصصات تناسبك.');setTimeout(askInterests,300);return true;}
+  return false;
+}
+function sendChat(e){
+  e.preventDefault();
+  const t=chatIn.value.trim(); if(!t) return; chatIn.value='';
+  addMsg(t,'me');
+  if(/من جديد|ابدأ|إعادة/.test(t)){startChat();return;}
+  if(answer(t)) return;
+  if(/قارن|مقارنة/.test(t)){addMsg('حاضر! سأنقلك إلى قسم المقارنة.','bot');setTimeout(()=>go('compare'),500);return;}
+  if(/حاسبة|احسب/.test(t)){addMsg('حاضر! سأنقلك إلى حاسبة المعدل.','bot');setTimeout(()=>go('calc'),500);return;}
+  if(/تخصصات|دليل|معدلات القبول/.test(t)){addMsg('حاضر! سأنقلك إلى التخصصات الجامعية.','bot');setTimeout(()=>go('majors'),500);return;}
+  const g=parseGpa(t);
+  if(g!==null){
+    P.gpa=g;renderProfile();
+    if(P.step<=2){addMsg(`تم تسجيل معدلك: ${g}%.`,'bot');document.querySelectorAll('.quick').forEach(q=>q.remove());
+      if(!P.interests.length){askInterests();}else{askUni();}}
+    else{addMsg(`تم تحديث معدلك إلى ${g}%.`,'bot');recommend();}
+    return;
+  }
+  say('لم أفهم سؤالك تمامًا 🤔. جرّب أحد الأسئلة التالية أو اكتب اسم تخصص أو معدلك:',EXAMPLES.map(q=>({t:q,fn:()=>answer(q)})));
+}
+
+
+/* ---------- القسم 4: الحاسبة ---------- */
+const MAXA=[100,100,60,40], MAXB=175;
+const SCI=['الرياضيات (متقدم)','الفيزياء','الكيمياء','العلوم الحياتية','علوم الأرض والبيئة'];
+const SCI4=['الفيزياء','الكيمياء','العلوم الحياتية','علوم الأرض والبيئة'];
+const HUMN=['التربية الإسلامية (تخصص)','علم الاجتماع وعلم النفس','الفلسفة','التاريخ','الجغرافيا','الثقافة المالية','رياضيات الأعمال'];
+const ALLX=[...SCI,'اللغة العربية (تخصص)','اللغة الإنجليزية (متقدم)',...HUMN];
+const FX=(...n)=>n.map(x=>({fixed:x}));
+const CH=(label,opts)=>({label,opts});
+const FIELDS={
+  2008:{
+    health:{n:'الحقل الصحي',s:[...FX('الكيمياء','العلوم الحياتية','اللغة الإنجليزية (متقدم)'),CH('المبحث الاختياري',ALLX)]},
+    eng:{n:'الحقل الهندسي',s:[...FX('الرياضيات (متقدم)','الفيزياء'),CH('المبحث الاختياري الأول',ALLX),CH('المبحث الاختياري الثاني',ALLX)]},
+    ste:{n:'حقل العلوم والتكنولوجيا',s:[...FX('الرياضيات (متقدم)'),CH('المبحث العلمي الأول',SCI4),CH('المبحث العلمي الثاني',SCI4),CH('المبحث الاختياري',ALLX)]},
+    lang:{n:'حقل اللغات والعلوم الاجتماعية',s:[...FX('اللغة العربية (تخصص)','اللغة الإنجليزية (متقدم)'),CH('المبحث الاختياري (علوم إنسانية)',HUMN),CH('المبحث الاختياري',ALLX)]},
+    law:{n:'حقل القانون والعلوم الشرعية',s:[...FX('اللغة العربية (تخصص)','التربية الإسلامية (تخصص)'),CH('المبحث الاختياري الأول',ALLX),CH('المبحث الاختياري الثاني',ALLX)]},
+    biz:{n:'حقل الأعمال',s:[...FX('رياضيات الأعمال','الثقافة المالية','اللغة الإنجليزية (متقدم)'),CH('المبحث الاختياري',ALLX)]}
+  },
+  2009:{
+    health:{n:'الحقل الصحي',s:[...FX('الكيمياء','العلوم الحياتية','اللغة الإنجليزية (متقدم)'),CH('المبحث العلمي الاختياري',['الرياضيات (متقدم)','الفيزياء','علوم الأرض والبيئة'])]},
+    ste:{n:'حقل العلوم والتكنولوجيا والهندسة',s:[...FX('الرياضيات (متقدم)','الفيزياء','اللغة الإنجليزية (متقدم)'),CH('المبحث العلمي الاختياري',['الكيمياء','العلوم الحياتية','علوم الأرض والبيئة'])]},
+    hum:{n:'حقل العلوم الإنسانية والاجتماعية',s:[...FX('اللغة العربية (تخصص)','اللغة الإنجليزية (متقدم)','التربية الإسلامية (تخصص)'),CH('المبحث الاختياري',['علم الاجتماع وعلم النفس','الفلسفة','التاريخ','الجغرافيا','الثقافة المالية'])]},
+    biz:{n:'حقل الأعمال',s:[...FX('رياضيات الأعمال','الثقافة المالية','اللغة الإنجليزية (متقدم)'),CH('المبحث الاختياري',['علم الاجتماع وعلم النفس','الفلسفة','التاريخ','الجغرافيا','التربية الإسلامية (تخصص)','اللغة العربية (تخصص)'])]}
+  }
+};
+const $=id=>document.getElementById(id);
+function setGen11(){$('a2l').textContent=$('gen11').value==='10'?'الرياضيات':'اللغة الإنجليزية';calc();}
+function setGen12(){
+  const g=$('gen12').value;
+  $('field12').innerHTML=Object.entries(FIELDS[g]).map(([k,f])=>`<option value="${k}">${f.n}</option>`).join('');
+  renderSlots();
+}
+function renderSlots(){
+  const f=FIELDS[$('gen12').value][$('field12').value];
+  const fixed=f.s.filter(x=>x.fixed).map(x=>x.fixed);
+  $('slots').innerHTML=f.s.map((x,i)=>{
+    const lab=x.fixed?`<label>${x.fixed}</label>`:`<div class="chsel"><small>${x.label}</small><select id="s${i}" onchange="calc()"><option value="">اختر المبحث</option>${x.opts.filter(o=>!fixed.includes(o)).map(o=>`<option>${o}</option>`).join('')}</select></div>`;
+    return `<div class="frow">${lab}<input type="number" min="0" max="175" step="0.5" id="b${i+1}" oninput="calc()" placeholder="0–175"><div class="w">من 175</div></div>`;
+  }).join('');
+  calc();
+}
+const val=(id,max)=>{const v=document.getElementById(id).value;if(v==='')return null;let n=parseFloat(v);if(isNaN(n))return null;return Math.min(max,Math.max(0,n));};
+function calc(){
+  const a=[1,2,3,4].map(i=>val('a'+i,MAXA[i-1])), b=[1,2,3,4].map(i=>val('b'+i,MAXB));
+  const fa=a.every(v=>v!==null), fb=b.every(v=>v!==null);
+  const sa=a.reduce((s,v)=>s+(v||0),0), sb=b.reduce((s,v)=>s+(v||0),0);
+  const p1=sa/10, p2=sb/10;
+  const anyA=a.some(v=>v!==null), anyB=b.some(v=>v!==null);
+  p1El.textContent=anyA?p1.toFixed(2)+(fa?'':' (جزئي)'):'--';
+  p2El.textContent=anyB?p2.toFixed(2)+(fb?'':' (جزئي)'):'--';
+  const low=a.some((v,i)=>v!==null&&v/MAXA[i]<0.4)||b.some(v=>v!==null&&v/MAXB<0.4);
+  const sels=[...document.querySelectorAll('#slots select')].map(x=>x.value);
+  const chosen=sels.filter(Boolean);
+  const dup=chosen.length!==new Set(chosen).size;
+  const total=sa+sb;
+  if(fa&&fb){
+    const pct=total/10;
+    finalPct.textContent=pct.toFixed(2);tot.textContent=total.toFixed(1);
+    ring.style.setProperty('--p',pct);
+  } else {
+    finalPct.textContent='--';tot.textContent=(anyA||anyB)?(total.toFixed(1)+' (جزئي)'):'--';
+    ring.style.setProperty('--p',0);
+  }
+  let al='';
+  if(low) al+='<div class="alert">⚠️ لديك علامة أقل من 40% في مبحث (علامة النجاح 40%). راجع تعليمات الوزارة بشأن الإعادة.</div>';
+  if(dup) al+='<div class="alert">⚠️ اخترت المبحث نفسه أكثر من مرة في الصف الثاني عشر.</div>';
+  if(sels.some(v=>v==='')&&anyB) al+='<div class="alert">اختر المبحث الاختياري في خانة الاختيار الخاصة به.</div>';
+  if(!(fa&&fb)&&(anyA||anyB)) al+='<div class="alert">أكمل جميع العلامات لعرض المعدل النهائي؛ المجموع المعروض حاليًا جزئي.</div>';
+  calcAlert.innerHTML=al;
+}
+const p1El=document.getElementById('p1'),p2El=document.getElementById('p2');
+
+/* ---------- تشغيل ---------- */
+
+buildChips();renderMajors();fillSelects();renderCompare();startChat();setGen12();setGen11();
+(function(){const h=location.hash.replace('#','');if(['majors','compare','mentor','calc'].includes(h))go(h);})();
+</script>
+</body>
+</html>
